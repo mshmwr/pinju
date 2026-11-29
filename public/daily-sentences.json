@@ -1,8 +1,176 @@
 {
-  "date": "2026-11-28",
-  "fetchedAt": "2026-11-28T02:33:40.823Z",
+  "date": "2026-11-29",
+  "fetchedAt": "2026-11-29T01:07:15.544Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
+    {
+      "en": "Running out of options, Israel’s Netanyahu offers power sharing deal to main rival Eisenkot",
+      "url": "https://edition.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Running out of options, Israel’s Netanyahu offers power sharing deal to main rival Eisenkot",
+        "sourceUrl": "https://edition.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
+        "zh": "以色列總理納坦雅胡在選項所剩無幾的情況下，向主要對手艾森科特提出權力分享協議。",
+        "accepted": [
+          [
+            "Running",
+            "out",
+            "of",
+            "options,",
+            "Israel’s",
+            "Netanyahu",
+            "offers",
+            "power",
+            "sharing",
+            "deal",
+            "to",
+            "main",
+            "rival",
+            "Eisenkot"
+          ]
+        ],
+        "distractors": [
+          "offer",
+          "offered",
+          "option",
+          "share",
+          "deals"
+        ],
+        "notes": [
+          {
+            "word": "Running",
+            "text": "此處的「Running out of options」是分詞構句，用來描述納坦雅胡所處的狀態，表示「在選項用盡的情況下」。",
+            "category": "其他"
+          },
+          {
+            "word": "options",
+            "text": "「options」是複數名詞，表示「多個選項」。",
+            "category": "單複數"
+          },
+          {
+            "word": "offers",
+            "text": "動詞「offers」使用現在式，表示這是一個新聞報導的即時事件或現況。",
+            "category": "時態"
+          },
+          {
+            "word": "sharing",
+            "text": "「sharing deal」中的「sharing」是動名詞作形容詞，修飾「deal」，表示「分享的協議」。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "What voters who backed Democrats want from the next Congress",
+      "url": "https://edition.cnn.com/2026/11/28/politics/democratic-voters-congress-cnn-polls-midterms",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "What voters who backed Democrats want from the next Congress",
+        "sourceUrl": "https://edition.cnn.com/2026/11/28/politics/democratic-voters-congress-cnn-polls-midterms",
+        "zh": "支持民主黨的選民希望下屆國會能做些什麼。",
+        "accepted": [
+          [
+            "What",
+            "voters",
+            "who",
+            "backed",
+            "Democrats",
+            "want",
+            "from",
+            "the",
+            "next",
+            "Congress"
+          ]
+        ],
+        "distractors": [
+          "wanted",
+          "wants",
+          "voter",
+          "backing",
+          "congress"
+        ],
+        "notes": [
+          {
+            "word": "What",
+            "text": "「What」在此引導一個名詞子句，作為句子主語的補語，表示「什麼事情」。",
+            "category": "其他"
+          },
+          {
+            "word": "backed",
+            "text": "「backed」是動詞的過去式，表示這些選民「過去支持」民主黨。",
+            "category": "時態"
+          },
+          {
+            "word": "want",
+            "text": "動詞「want」使用現在式，與主語「voters」保持一致，表示他們「現在希望」的事情。",
+            "category": "時態"
+          },
+          {
+            "word": "from",
+            "text": "介係詞「from」表示「來自…」，說明他們希望從下屆國會獲得什麼。",
+            "category": "介係詞"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞「the」用於特指「下屆國會」。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "JD Vance faces an uncomfortable new reality ahead of 2028",
+      "url": "https://edition.cnn.com/2026/11/28/politics/trump-maga-movement-successor-republicans",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "JD Vance faces an uncomfortable new reality ahead of 2028",
+        "sourceUrl": "https://edition.cnn.com/2026/11/28/politics/trump-maga-movement-successor-republicans",
+        "zh": "JD Vance在2028年之前面臨一個令人不安的新現實。",
+        "accepted": [
+          [
+            "JD",
+            "Vance",
+            "faces",
+            "an",
+            "uncomfortable",
+            "new",
+            "reality",
+            "ahead",
+            "of",
+            "2028"
+          ]
+        ],
+        "distractors": [
+          "face",
+          "faced",
+          "uncomfortably",
+          "realities",
+          "in"
+        ],
+        "notes": [
+          {
+            "word": "faces",
+            "text": "動詞「faces」使用現在式，表示這是JD Vance目前面臨的狀況。",
+            "category": "時態"
+          },
+          {
+            "word": "an",
+            "text": "不定冠詞「an」用於修飾以母音開頭的形容詞「uncomfortable」。",
+            "category": "冠詞"
+          },
+          {
+            "word": "uncomfortable",
+            "text": "形容詞「uncomfortable」修飾名詞「reality」，表示「令人不安的現實」。",
+            "category": "其他"
+          },
+          {
+            "word": "ahead of",
+            "text": "片語「ahead of」表示「在…之前」。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
     {
       "en": "Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down",
       "url": "https://edition.cnn.com/2026/11/27/world/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down",
@@ -10,7 +178,7 @@
         "theme": "今日新聞",
         "sourceEn": "Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down",
         "sourceUrl": "https://edition.cnn.com/2026/11/27/world/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down",
-        "zh": "西班牙總理桑切斯曾挺身對抗川普。現在，他自己的選民可能即將將他拉下馬。",
+        "zh": "西班牙總理桑切斯曾挺身對抗川普。他自己的選民可能即將讓他下台。",
         "accepted": [
           [
             "Spain’s",
@@ -18,8 +186,7 @@
             "stood",
             "up",
             "against",
-            "Trump",
-            ".",
+            "Trump.",
             "His",
             "own",
             "voters",
@@ -34,522 +201,288 @@
         ],
         "distractors": [
           "stand",
-          "upright",
-          "againsts",
+          "stands",
           "voter",
-          "brings",
-          "downfall"
+          "will",
+          "bringed"
         ],
         "notes": [
           {
-            "word": "stood up against",
-            "text": "「stood up against」是「挺身對抗」的意思，這裡用過去式「stood」表示過去發生的動作。",
+            "word": "stood up",
+            "text": "「stood up against」是動詞片語的過去式，表示「過去曾挺身對抗」。",
             "category": "時態"
           },
           {
+            "word": "against",
+            "text": "介係詞「against」表示「對抗、反對」。",
+            "category": "介係詞"
+          },
+          {
             "word": "may be about to",
-            "text": "「may be about to」表示「可能即將」發生某事，強調可能性和即將性。",
+            "text": "「may be about to」表示「可能即將發生」，強調可能性和即將性。",
             "category": "其他"
           },
           {
             "word": "bring him down",
-            "text": "「bring him down」是一個片語動詞，意指「使他垮台」或「將他拉下馬」。",
+            "text": "片語動詞「bring down」表示「使…下台、推翻」。",
             "category": "其他"
           },
           {
-            "word": "Spain’s",
-            "text": "「Spain’s」是所有格，表示「西班牙的」，修飾後面的名詞「Sánchez」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Spain to vote for a new prime minister in Sunday snap election",
-      "url": "https://edition.cnn.com/2026/11/27/world/video/spain-snap-election-prime-minister-mosquera-pkg-112712aseg1-cnni-world-fast",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Spain to vote for a new prime minister in Sunday snap election",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/world/video/spain-snap-election-prime-minister-mosquera-pkg-112712aseg1-cnni-world-fast",
-        "zh": "西班牙將在週日的閃電選舉中投票選出新總理。",
-        "accepted": [
-          [
-            "Spain",
-            "to",
-            "vote",
-            "for",
-            "a",
-            "new",
-            "prime",
-            "minister",
-            "in",
-            "Sunday",
-            "snap",
-            "election"
-          ]
-        ],
-        "distractors": [
-          "voted",
-          "newly",
-          "ministers",
-          "on",
-          "snapped",
-          "elections"
-        ],
-        "notes": [
-          {
-            "word": "to vote",
-            "text": "新聞標題中常用「to + 動詞原形」來表示未來將發生的事件。",
-            "category": "時態"
-          },
-          {
-            "word": "a new prime minister",
-            "text": "「a」是冠詞，用於單數可數名詞前，這裡指「一位新的首相」。",
-            "category": "冠詞"
-          },
-          {
-            "word": "in Sunday snap election",
-            "text": "「in」在這裡表示在某個事件或時間點中。 「snap election」指「閃電選舉」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "prime minister",
-            "text": "「prime minister」是「首相」或「總理」的意思，是一個複合名詞。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Illustration by Sarah Hashemi, CNN/Getty Images/Adobe Stock",
-      "url": "https://edition.cnn.com/2026/11/27/politics/trump-cabinet-military-bases",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Illustration by Sarah Hashemi, CNN/Getty Images/Adobe Stock",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/politics/trump-cabinet-military-bases",
-        "zh": "插圖由莎拉·哈希米繪製，來源為CNN/Getty Images/Adobe Stock。",
-        "accepted": [
-          [
-            "Illustration",
-            "by",
-            "Sarah",
-            "Hashemi",
-            ",",
-            "CNN/Getty",
-            "Images/Adobe",
-            "Stock"
-          ]
-        ],
-        "distractors": [
-          "Illustrations",
-          "from",
-          "Sarahs",
-          "Hashemis",
-          "Image",
-          "Stocks"
-        ],
-        "notes": [
-          {
-            "word": "Illustration",
-            "text": "「Illustration」是「插圖」的意思，這裡作為句子的主語。",
-            "category": "其他"
-          },
-          {
-            "word": "by",
-            "text": "「by」在這裡表示作者或創作者，意為「由…所作」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "CNN/Getty Images/Adobe Stock",
-            "text": "這些是圖片的來源或版權方，用斜線連接表示多個來源。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "The case that illustrates how Trump’s retribution campaign is falling short",
-      "url": "https://edition.cnn.com/2026/11/27/politics/trump-retribution-campaign-prosecution",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "The case that illustrates how Trump’s retribution campaign is falling short",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/politics/trump-retribution-campaign-prosecution",
-        "zh": "這個案例說明了川普的報復行動是如何失敗的。",
-        "accepted": [
-          [
-            "The",
-            "case",
-            "that",
-            "illustrates",
-            "how",
-            "Trump’s",
-            "retribution",
-            "campaign",
-            "is",
-            "falling",
-            "short"
-          ]
-        ],
-        "distractors": [
-          "cases",
-          "illustrate",
-          "Trump",
-          "retributions",
-          "campaigns",
-          "fell"
-        ],
-        "notes": [
-          {
-            "word": "The case that illustrates",
-            "text": "「that」是關係代名詞，引導一個形容詞子句，修飾前面的「case」。",
-            "category": "其他"
-          },
-          {
-            "word": "illustrates",
-            "text": "動詞「illustrates」是第三人稱單數現在式，與主語「case」保持一致。",
-            "category": "時態"
-          },
-          {
-            "word": "Trump’s retribution campaign",
-            "text": "「Trump’s」是所有格，表示「川普的」。「retribution campaign」意為「報復行動」。",
-            "category": "其他"
-          },
-          {
-            "word": "is falling short",
-            "text": "「is falling short」是現在進行式，表示「正在失敗」或「未能達到預期」。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "What’s behind Trump’s post about Iraq?",
-      "url": "https://edition.cnn.com/2026/11/27/middleeast/iraq-kurdish-trump-al-zaidi-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "What’s behind Trump’s post about Iraq?",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/middleeast/iraq-kurdish-trump-al-zaidi-intl",
-        "zh": "川普關於伊拉克的貼文背後有什麼？",
-        "accepted": [
-          [
-            "What’s",
-            "behind",
-            "Trump’s",
-            "post",
-            "about",
-            "Iraq",
-            "?"
-          ]
-        ],
-        "distractors": [
-          "Whats",
-          "behinded",
-          "Trump",
-          "posts",
-          "on",
-          "Iraqs"
-        ],
-        "notes": [
-          {
-            "word": "What’s",
-            "text": "「What’s」是「What is」的縮寫，表示「什麼是」。",
-            "category": "其他"
-          },
-          {
-            "word": "behind",
-            "text": "「behind」是介係詞，表示「在…後面」，這裡引申為「…背後的原因」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "Trump’s post",
-            "text": "「Trump’s」是所有格，表示「川普的」。「post」在這裡指「貼文」。",
-            "category": "其他"
-          },
-          {
-            "word": "about Iraq",
-            "text": "「about」是介係詞，表示「關於」。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Oil prices are again rising - here’s why",
-      "url": "https://edition.cnn.com/2026/11/27/business/oil-prices-rising-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Oil prices are again rising - here’s why",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/business/oil-prices-rising-intl",
-        "zh": "油價再次上漲——這就是原因。",
-        "accepted": [
-          [
-            "Oil",
-            "prices",
-            "are",
-            "again",
-            "rising",
-            "-",
-            "here’s",
-            "why"
-          ]
-        ],
-        "distractors": [
-          "Oils",
-          "price",
-          "is",
-          "rise",
-          "heres",
-          "where"
-        ],
-        "notes": [
-          {
-            "word": "Oil prices",
-            "text": "「Oil prices」是複數名詞，因此動詞使用「are」。",
+            "word": "voters",
+            "text": "「voters」是複數名詞，表示「多位選民」。",
             "category": "單複數"
-          },
-          {
-            "word": "are again rising",
-            "text": "「are rising」是現在進行式，表示「正在上漲」。「again」表示「再次」。",
-            "category": "時態"
-          },
-          {
-            "word": "here’s why",
-            "text": "「here’s why」是「here is why」的縮寫，表示「這就是原因」。",
-            "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "Houthis strike Saudi oil infrastructure as Riyadh intensifies attacks on Yemen",
-      "url": "https://edition.cnn.com/2026/11/26/middleeast/houthi-saudi-oil-refinery-strike-satellite-imagery-intl",
+      "en": "Spanish voters reflect on their choices ahead of elections",
+      "url": "https://edition.cnn.com/2026/11/28/world/video/spain-election-madrid-mosquera-latam-intl",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Houthis strike Saudi oil infrastructure as Riyadh intensifies attacks on Yemen",
-        "sourceUrl": "https://edition.cnn.com/2026/11/26/middleeast/houthi-saudi-oil-refinery-strike-satellite-imagery-intl",
-        "zh": "胡塞武裝襲擊沙特石油基礎設施，利雅德加強對葉門的襲擊。",
+        "sourceEn": "Spanish voters reflect on their choices ahead of elections",
+        "sourceUrl": "https://edition.cnn.com/2026/11/28/world/video/spain-election-madrid-mosquera-latam-intl",
+        "zh": "西班牙選民在選舉前反思他們的選擇。",
         "accepted": [
           [
-            "Houthis",
-            "strike",
-            "Saudi",
-            "oil",
-            "infrastructure",
-            "as",
-            "Riyadh",
-            "intensifies",
-            "attacks",
+            "Spanish",
+            "voters",
+            "reflect",
             "on",
-            "Yemen"
+            "their",
+            "choices",
+            "ahead",
+            "of",
+            "elections"
           ]
         ],
         "distractors": [
-          "Houthi",
-          "strikes",
-          "Saudis",
-          "oils",
-          "infrastructures",
-          "intensify"
+          "voter",
+          "reflected",
+          "choice",
+          "in",
+          "election"
         ],
         "notes": [
           {
-            "word": "Houthis strike",
-            "text": "「Houthis」是複數名詞，指「胡塞武裝」，動詞「strike」用原形。",
+            "word": "voters",
+            "text": "「voters」是複數名詞，表示「多位選民」。",
             "category": "單複數"
           },
           {
-            "word": "Saudi oil infrastructure",
-            "text": "「Saudi」是形容詞，表示「沙特的」。 「infrastructure」是不可數名詞，指「基礎設施」。",
-            "category": "其他"
-          },
-          {
-            "word": "as Riyadh intensifies",
-            "text": "「as」在這裡表示「同時」或「當…時」。 「Riyadh」是單數名詞，動詞「intensifies」用第三人稱單數現在式。",
-            "category": "時態"
-          },
-          {
-            "word": "attacks on Yemen",
-            "text": "「attacks on」表示「對…的襲擊」。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "WWE star Bronson Reed dies at 38 due to ‘medical complications’",
-      "url": "https://edition.cnn.com/2026/11/27/sport/bronson-reed-wwe-dies",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "WWE star Bronson Reed dies at 38 due to ‘medical complications’",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/sport/bronson-reed-wwe-dies",
-        "zh": "WWE明星布朗森·里德因「醫療併發症」於38歲去世。",
-        "accepted": [
-          [
-            "WWE",
-            "star",
-            "Bronson",
-            "Reed",
-            "dies",
-            "at",
-            "38",
-            "due",
-            "to",
-            "‘medical",
-            "complications’"
-          ]
-        ],
-        "distractors": [
-          "stars",
-          "die",
-          "attained",
-          "dues",
-          "from",
-          "complication"
-        ],
-        "notes": [
-          {
-            "word": "WWE star Bronson Reed",
-            "text": "「star」是單數名詞，指「明星」。",
-            "category": "單複數"
-          },
-          {
-            "word": "dies",
-            "text": "新聞標題常用現在式動詞來描述最近發生的事件，這裡「dies」是第三人稱單數現在式。",
-            "category": "時態"
-          },
-          {
-            "word": "at 38",
-            "text": "「at」在這裡表示年齡，意為「在38歲時」。",
+            "word": "reflect on",
+            "text": "片語動詞「reflect on」表示「反思、思考」。",
             "category": "介係詞"
           },
           {
-            "word": "due to",
-            "text": "「due to」是一個片語，表示「由於」或「因為」。",
-            "category": "其他"
+            "word": "choices",
+            "text": "「choices」是複數名詞，表示「多個選擇」。",
+            "category": "單複數"
           },
           {
-            "word": "medical complications",
-            "text": "「complications」是複數名詞，指「併發症」。",
+            "word": "ahead of",
+            "text": "片語「ahead of」表示「在…之前」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "elections",
+            "text": "「elections」是複數名詞，表示「多場選舉」或「選舉活動」。",
             "category": "單複數"
           }
         ]
       }
     },
     {
-      "en": "Chinese intelligence recruitment growing more sophisticated, CIA expert says",
-      "url": "https://edition.cnn.com/2026/11/27/world/video/chinese-intelligence-recruitment-cia-intldsk-digivid",
+      "en": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
+      "url": "https://edition.cnn.com/2026/11/28/us/earthquake-california",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Chinese intelligence recruitment growing more sophisticated, CIA expert says",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/world/video/chinese-intelligence-recruitment-cia-intldsk-digivid",
-        "zh": "中情局專家稱，中國情報招募活動日益複雜。",
+        "sourceEn": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
+        "sourceUrl": "https://edition.cnn.com/2026/11/28/us/earthquake-california",
+        "zh": "初步5.0級地震襲擊洛杉磯附近海岸後，感受到多次餘震。",
         "accepted": [
           [
-            "Chinese",
-            "intelligence",
-            "recruitment",
-            "growing",
-            "more",
-            "sophisticated",
-            ",",
-            "CIA",
-            "expert",
-            "says"
+            "Numerous",
+            "aftershocks",
+            "felt",
+            "after",
+            "preliminary",
+            "5.0",
+            "earthquake",
+            "strikes",
+            "off",
+            "the",
+            "coast",
+            "near",
+            "Los",
+            "Angeles"
           ]
         ],
         "distractors": [
-          "China",
-          "intelligences",
-          "recruitments",
-          "grew",
-          "most",
-          "experts"
-        ],
-        "notes": [
-          {
-            "word": "Chinese intelligence recruitment",
-            "text": "「Chinese」是形容詞，表示「中國的」。 「intelligence recruitment」指「情報招募」。",
-            "category": "其他"
-          },
-          {
-            "word": "growing more sophisticated",
-            "text": "這裡省略了「is」，完整的句子是「is growing more sophisticated」，表示「正變得更加複雜」。",
-            "category": "時態"
-          },
-          {
-            "word": "more sophisticated",
-            "text": "「more」用於比較級，表示「更…」。 「sophisticated」是形容詞，意為「複雜的」。",
-            "category": "其他"
-          },
-          {
-            "word": "CIA expert says",
-            "text": "新聞標題中常將引述者的動詞放在句末，這裡「says」是第三人稱單數現在式。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "American Airlines jets clip wings at Washington DC area airport",
-      "url": "https://edition.cnn.com/2026/11/27/us/american-airlines-jet-clips-wing-reagan-national",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "American Airlines jets clip wings at Washington DC area airport",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/us/american-airlines-jet-clips-wing-reagan-national",
-        "zh": "美國航空公司噴射機在華盛頓特區機場擦撞機翼。",
-        "accepted": [
-          [
-            "American",
-            "Airlines",
-            "jets",
-            "clip",
-            "wings",
-            "at",
-            "Washington",
-            "DC",
-            "area",
-            "airport"
-          ]
-        ],
-        "distractors": [
-          "America",
-          "Airline",
-          "jet",
-          "clips",
-          "wing",
+          "aftershock",
+          "feels",
+          "strike",
+          "striking",
           "on"
         ],
         "notes": [
           {
-            "word": "American Airlines jets",
-            "text": "「Airlines」和「jets」都是複數名詞，表示多架飛機。",
+            "word": "Numerous",
+            "text": "「Numerous」是形容詞，表示「大量的、許多的」，修飾複數名詞「aftershocks」。",
+            "category": "其他"
+          },
+          {
+            "word": "aftershocks",
+            "text": "「aftershocks」是複數名詞，表示「多次餘震」。",
             "category": "單複數"
           },
           {
-            "word": "clip",
-            "text": "新聞標題常用動詞原形表示最近發生的事件，這裡「clip」意為「擦撞」。",
+            "word": "felt",
+            "text": "「felt」是動詞「feel」的過去分詞，此處為被動語態的省略形式，表示「被感受到」。",
             "category": "時態"
           },
           {
-            "word": "wings",
-            "text": "「wings」是複數名詞，指「機翼」。",
-            "category": "單複數"
+            "word": "strikes",
+            "text": "動詞「strikes」使用現在式，表示這是新聞報導的即時事件。",
+            "category": "時態"
           },
           {
-            "word": "at Washington DC area airport",
-            "text": "「at」表示地點，意為「在…機場」。",
+            "word": "off the coast",
+            "text": "片語「off the coast」表示「在海岸外」。",
             "category": "介係詞"
           }
         ]
       }
     },
     {
-      "en": "Inside DJ Diplo’s exclusive Jamaican retreat",
-      "url": "https://edition.cnn.com/2026/11/27/travel/video/diplo-jamaican-retreat-seasons-spc-vrtc",
+      "en": "What we know about the Princess of Wales’ new documentary",
+      "url": "https://edition.cnn.com/2026/11/27/uk/kate-princess-of-wales-heal-cancer-documentary-gbr-intl",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Inside DJ Diplo’s exclusive Jamaican retreat",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/travel/video/diplo-jamaican-retreat-seasons-spc-vrtc",
+        "sourceEn": "What we know about the Princess of Wales’ new documentary",
+        "sourceUrl": "https://edition.cnn.com/2026/11/27/uk/kate-princess-of-wales-heal-cancer-documentary-gbr-intl",
+        "zh": "我們對威爾斯王妃新紀錄片的了解。",
+        "accepted": [
+          [
+            "What",
+            "we",
+            "know",
+            "about",
+            "the",
+            "Princess",
+            "of",
+            "Wales’",
+            "new",
+            "documentary"
+          ]
+        ],
+        "distractors": [
+          "knew",
+          "knowing",
+          "a",
+          "documentaries",
+          "from"
+        ],
+        "notes": [
+          {
+            "word": "What",
+            "text": "「What」在此引導一個名詞子句，作為句子的主語，表示「我們所知道的事情」。",
+            "category": "其他"
+          },
+          {
+            "word": "know",
+            "text": "動詞「know」使用現在式，表示「我們現在知道」的資訊。",
+            "category": "時態"
+          },
+          {
+            "word": "about",
+            "text": "介係詞「about」表示「關於…」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞「the」用於特指「威爾斯王妃」。",
+            "category": "冠詞"
+          },
+          {
+            "word": "Wales’",
+            "text": "「Wales’」是所有格形式，表示「威爾斯王妃的」。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
+      "url": "https://edition.cnn.com/2026/11/28/sport/lakers-doncic-shoved-by-fan",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
+        "sourceUrl": "https://edition.cnn.com/2026/11/28/sport/lakers-doncic-shoved-by-fan",
+        "zh": "我爬了一座山來強化我的骨骼。我下來時擺脫了母親的恐懼。",
+        "accepted": [
+          [
+            "I",
+            "climbed",
+            "a",
+            "mountain",
+            "to",
+            "strengthen",
+            "my",
+            "bones.",
+            "I",
+            "came",
+            "down",
+            "free",
+            "of",
+            "my",
+            "mother’s",
+            "fear"
+          ]
+        ],
+        "distractors": [
+          "climb",
+          "climbing",
+          "bone",
+          "come",
+          "freed"
+        ],
+        "notes": [
+          {
+            "word": "climbed",
+            "text": "動詞「climbed」使用過去式，表示「過去爬山」的動作。",
+            "category": "時態"
+          },
+          {
+            "word": "a",
+            "text": "不定冠詞「a」用於修飾單數可數名詞「mountain」。",
+            "category": "冠詞"
+          },
+          {
+            "word": "to strengthen",
+            "text": "「to strengthen」是不定詞片語，表示目的，即「為了強化」。",
+            "category": "其他"
+          },
+          {
+            "word": "bones",
+            "text": "「bones」是複數名詞，表示「多根骨骼」。",
+            "category": "單複數"
+          },
+          {
+            "word": "came down",
+            "text": "片語動詞「came down」使用過去式，表示「下來」的動作。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "I climbed a mountain to strengthen my bones. I came down free of my mother’s fear",
+      "url": "https://edition.cnn.com/2026/11/28/health/mountain-marathon-mother-cancer-osteopenia",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "I climbed a mountain to strengthen my bones. I came down free of my mother’s fear",
+        "sourceUrl": "https://edition.cnn.com/2026/11/28/health/mountain-marathon-mother-cancer-osteopenia",
         "zh": "DJ Diplo在牙買加的獨家度假勝地內部。",
         "accepted": [
           [
@@ -562,83 +495,147 @@
           ]
         ],
         "distractors": [
-          "Insides",
-          "DJs",
-          "Diplos",
+          "outside",
           "exclusively",
-          "Jamaica",
-          "retreats"
+          "retreats",
+          "a",
+          "the"
         ],
         "notes": [
           {
             "word": "Inside",
-            "text": "「Inside」在這裡作介係詞，表示「在…內部」。",
+            "text": "「Inside」在此作介係詞，表示「在…內部」。",
             "category": "介係詞"
           },
           {
-            "word": "DJ Diplo’s",
-            "text": "「Diplo’s」是所有格，表示「Diplo的」。",
+            "word": "Diplo’s",
+            "text": "「Diplo’s」是所有格形式，表示「Diplo的」。",
             "category": "其他"
           },
           {
             "word": "exclusive",
-            "text": "「exclusive」是形容詞，表示「獨家的」或「專屬的」。",
+            "text": "形容詞「exclusive」修飾名詞「retreat」，表示「獨家的、專屬的」。",
             "category": "其他"
           },
           {
-            "word": "Jamaican retreat",
-            "text": "「Jamaican」是形容詞，表示「牙買加的」。 「retreat」在這裡指「度假勝地」。",
+            "word": "Jamaican",
+            "text": "「Jamaican」是形容詞，表示「牙買加的」。",
             "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "Style Hufton + Crow/Courtesy London Museum",
-      "url": "https://edition.cnn.com/2026/11/27/style/london-museum-opens-objects",
+      "en": "Inside DJ Diplo’s exclusive Jamaican retreat",
+      "url": "https://edition.cnn.com/2026/11/27/travel/video/diplo-jamaican-retreat-seasons-spc-vrtc",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Style Hufton + Crow/Courtesy London Museum",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/style/london-museum-opens-objects",
-        "zh": "風格由Hufton + Crow設計/倫敦博物館提供。",
+        "sourceEn": "Inside DJ Diplo’s exclusive Jamaican retreat",
+        "sourceUrl": "https://edition.cnn.com/2026/11/27/travel/video/diplo-jamaican-retreat-seasons-spc-vrtc",
+        "zh": "隨著美國壓力收緊，物價上漲打擊伊朗人。",
         "accepted": [
           [
-            "Style",
-            "Hufton",
-            "+",
-            "Crow/Courtesy",
-            "London",
-            "Museum"
+            "Rising",
+            "prices",
+            "hit",
+            "Iranians",
+            "as",
+            "US",
+            "pressure",
+            "tightens"
           ]
         ],
         "distractors": [
-          "Styles",
-          "Huftons",
-          "Crows",
-          "Courtesies",
-          "Londons",
-          "Museums"
+          "rise",
+          "rose",
+          "price",
+          "hits",
+          "tighten"
         ],
         "notes": [
           {
-            "word": "Style",
-            "text": "「Style」在這裡指「風格」或「設計」。",
+            "word": "Rising",
+            "text": "「Rising」是現在分詞作形容詞，修飾「prices」，表示「正在上漲的」。",
             "category": "其他"
           },
           {
-            "word": "Hufton + Crow",
-            "text": "這是一個設計團隊或公司的名稱。",
+            "word": "prices",
+            "text": "「prices」是複數名詞，表示「多種物價」。",
+            "category": "單複數"
+          },
+          {
+            "word": "hit",
+            "text": "動詞「hit」使用現在式，表示這是持續發生的狀況。",
+            "category": "時態"
+          },
+          {
+            "word": "Iranians",
+            "text": "「Iranians」是複數名詞，表示「伊朗人」。",
+            "category": "單複數"
+          },
+          {
+            "word": "tightens",
+            "text": "動詞「tightens」使用現在式，表示美國壓力「正在收緊」。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Rising prices hit Iranians as US pressure tightens",
+      "url": "https://edition.cnn.com/2026/11/28/world/video/tehran-rising-prices-iranians-intldsk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Rising prices hit Iranians as US pressure tightens",
+        "sourceUrl": "https://edition.cnn.com/2026/11/28/world/video/tehran-rising-prices-iranians-intldsk",
+        "zh": "伊朗大使告訴CNN，伊朗願意與美國談判。",
+        "accepted": [
+          [
+            "Iranian",
+            "ambassador",
+            "tells",
+            "CNN",
+            "Iran",
+            "is",
+            "willing",
+            "to",
+            "negotiate",
+            "with",
+            "US"
+          ]
+        ],
+        "distractors": [
+          "told",
+          "tell",
+          "ambassadors",
+          "was",
+          "negotiated"
+        ],
+        "notes": [
+          {
+            "word": "tells",
+            "text": "動詞「tells」使用現在式，表示這是新聞報導的即時訊息或現況。",
+            "category": "時態"
+          },
+          {
+            "word": "is",
+            "text": "動詞「is」使用現在式，表示伊朗「現在是」願意談判的。",
+            "category": "時態"
+          },
+          {
+            "word": "willing to",
+            "text": "片語「willing to」表示「願意做某事」。",
             "category": "其他"
           },
           {
-            "word": "/Courtesy",
-            "text": "「/Courtesy」表示「由…提供」，是新聞標題中常見的簡潔表達方式。",
+            "word": "negotiate",
+            "text": "「negotiate」是動詞原形，跟在「to」後面，表示「談判」。",
             "category": "其他"
           },
           {
-            "word": "London Museum",
-            "text": "「London Museum」指「倫敦博物館」。",
-            "category": "其他"
+            "word": "with",
+            "text": "介係詞「with」表示「與…一起」。",
+            "category": "介係詞"
           }
         ]
       }
