@@ -1,119 +1,637 @@
 {
-  "date": "2026-11-29",
-  "fetchedAt": "2026-11-29T01:07:15.544Z",
+  "date": "2026-11-30",
+  "fetchedAt": "2026-11-30T01:52:18.828Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "Running out of options, Israel’s Netanyahu offers power sharing deal to main rival Eisenkot",
-      "url": "https://edition.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
+      "en": "Conservatives win Spain’s election but need far right to govern, ending 8 years of PM Sánchez",
+      "url": "https://edition.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Running out of options, Israel’s Netanyahu offers power sharing deal to main rival Eisenkot",
-        "sourceUrl": "https://edition.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
-        "zh": "以色列總理納坦雅胡在選項所剩無幾的情況下，向主要對手艾森科特提出權力分享協議。",
+        "sourceEn": "Conservatives win Spain’s election but need far right to govern, ending 8 years of PM Sánchez",
+        "sourceUrl": "https://edition.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
+        "zh": "保守黨贏得西班牙大選，但需要極右翼才能執政，結束了桑切斯首相的八年任期。",
         "accepted": [
           [
-            "Running",
-            "out",
-            "of",
-            "options,",
-            "Israel’s",
-            "Netanyahu",
-            "offers",
-            "power",
-            "sharing",
-            "deal",
+            "Conservatives",
+            "win",
+            "Spain’s",
+            "election",
+            "but",
+            "need",
+            "far",
+            "right",
             "to",
-            "main",
-            "rival",
-            "Eisenkot"
+            "govern",
+            ",",
+            "ending",
+            "8",
+            "years",
+            "of",
+            "PM",
+            "Sánchez"
           ]
         ],
         "distractors": [
-          "offer",
-          "offered",
-          "option",
-          "share",
-          "deals"
+          "won",
+          "needs",
+          "governs",
+          "end",
+          "year",
+          "rightly"
         ],
         "notes": [
           {
-            "word": "Running",
-            "text": "此處的「Running out of options」是分詞構句，用來描述納坦雅胡所處的狀態，表示「在選項用盡的情況下」。",
-            "category": "其他"
-          },
-          {
-            "word": "options",
-            "text": "「options」是複數名詞，表示「多個選項」。",
-            "category": "單複數"
-          },
-          {
-            "word": "offers",
-            "text": "動詞「offers」使用現在式，表示這是一個新聞報導的即時事件或現況。",
+            "word": "win",
+            "text": "此處使用現在式 'win' 是新聞標題常見的寫法，表示已發生的事件，但語氣更為即時。",
             "category": "時態"
           },
           {
-            "word": "sharing",
-            "text": "「sharing deal」中的「sharing」是動名詞作形容詞，修飾「deal」，表示「分享的協議」。",
+            "word": "ending",
+            "text": "'ending' 是現在分詞，用來表示結果或伴隨的動作，修飾前面的主句。",
+            "category": "其他"
+          },
+          {
+            "word": "to govern",
+            "text": "'to govern' 是不定詞片語，表示目的，即「為了執政」。",
+            "category": "其他"
+          },
+          {
+            "word": "8 years",
+            "text": "數字 '8' 後面接 'years'，表示複數年。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Israeli leadership rival Eisenkot rebuffs Netanyahu’s power-sharing plan",
+      "url": "https://edition.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Israeli leadership rival Eisenkot rebuffs Netanyahu’s power-sharing plan",
+        "sourceUrl": "https://edition.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
+        "zh": "以色列領導層競爭對手艾森科特拒絕了內塔尼亞胡的權力分享計畫。",
+        "accepted": [
+          [
+            "Israeli",
+            "leadership",
+            "rival",
+            "Eisenkot",
+            "rebuffs",
+            "Netanyahu’s",
+            "power-sharing",
+            "plan"
+          ]
+        ],
+        "distractors": [
+          "rebuffed",
+          "rivalry",
+          "plans",
+          "power",
+          "share",
+          "leadership’s"
+        ],
+        "notes": [
+          {
+            "word": "rebuffs",
+            "text": "新聞標題常用現在式動詞來描述已發生的事件，使報導聽起來更即時。",
+            "category": "時態"
+          },
+          {
+            "word": "Netanyahu’s",
+            "text": "'Netanyahu’s' 是所有格，表示「內塔尼亞胡的」。",
+            "category": "其他"
+          },
+          {
+            "word": "power-sharing",
+            "text": "'power-sharing' 是一個複合形容詞，修飾 'plan'，表示「權力分享的」。",
+            "category": "其他"
+          },
+          {
+            "word": "rival",
+            "text": "'rival' 在此作名詞，指「競爭對手」。",
             "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "What voters who backed Democrats want from the next Congress",
-      "url": "https://edition.cnn.com/2026/11/28/politics/democratic-voters-congress-cnn-polls-midterms",
+      "en": "Netanyahu’s last-minute pitch falls flat with rival",
+      "url": "https://edition.cnn.com/2026/11/29/world/video/netanyahus-last-minute-pitch-falls-flat-with-rival-digvid-vrtc",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "What voters who backed Democrats want from the next Congress",
-        "sourceUrl": "https://edition.cnn.com/2026/11/28/politics/democratic-voters-congress-cnn-polls-midterms",
-        "zh": "支持民主黨的選民希望下屆國會能做些什麼。",
+        "sourceEn": "Netanyahu’s last-minute pitch falls flat with rival",
+        "sourceUrl": "https://edition.cnn.com/2026/11/29/world/video/netanyahus-last-minute-pitch-falls-flat-with-rival-digvid-vrtc",
+        "zh": "內塔尼亞胡的最後一刻提議與競爭對手意見不合，未能奏效。",
         "accepted": [
           [
-            "What",
-            "voters",
-            "who",
-            "backed",
-            "Democrats",
-            "want",
-            "from",
-            "the",
-            "next",
-            "Congress"
+            "Netanyahu’s",
+            "last-minute",
+            "pitch",
+            "falls",
+            "flat",
+            "with",
+            "rival"
           ]
         ],
         "distractors": [
-          "wanted",
-          "wants",
-          "voter",
-          "backing",
-          "congress"
+          "fell",
+          "pitches",
+          "rivals",
+          "flats",
+          "last",
+          "minutes"
         ],
         "notes": [
           {
-            "word": "What",
-            "text": "「What」在此引導一個名詞子句，作為句子主語的補語，表示「什麼事情」。",
+            "word": "falls flat",
+            "text": "'falls flat' 是一個慣用語，意為「未能奏效」、「失敗」。",
             "category": "其他"
           },
           {
-            "word": "backed",
-            "text": "「backed」是動詞的過去式，表示這些選民「過去支持」民主黨。",
-            "category": "時態"
+            "word": "last-minute",
+            "text": "'last-minute' 是一個複合形容詞，表示「最後一刻的」。",
+            "category": "其他"
           },
           {
-            "word": "want",
-            "text": "動詞「want」使用現在式，與主語「voters」保持一致，表示他們「現在希望」的事情。",
-            "category": "時態"
-          },
-          {
-            "word": "from",
-            "text": "介係詞「from」表示「來自…」，說明他們希望從下屆國會獲得什麼。",
+            "word": "with",
+            "text": "介係詞 'with' 在此表示「與...意見不合」或「在...面前」。",
             "category": "介係詞"
           },
           {
-            "word": "the",
-            "text": "定冠詞「the」用於特指「下屆國會」。",
-            "category": "冠詞"
+            "word": "pitch",
+            "text": "在此句中，'pitch' 作名詞，意為「提議」或「推銷」。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Changed government in Israel ‘could happen any day now,’ former State Dept. official says",
+      "url": "https://edition.cnn.com/2026/11/29/world/video/israel-netanyahu-eisenkot-meeting-power-sharing-joel-rubin-intv-nrtf",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Changed government in Israel ‘could happen any day now,’ former State Dept. official says",
+        "sourceUrl": "https://edition.cnn.com/2026/11/29/world/video/israel-netanyahu-eisenkot-meeting-power-sharing-joel-rubin-intv-nrtf",
+        "zh": "一位前國務院官員表示，以色列政府的變革「隨時都可能發生」。",
+        "accepted": [
+          [
+            "Changed",
+            "government",
+            "in",
+            "Israel",
+            "‘could",
+            "happen",
+            "any",
+            "day",
+            "now",
+            ",’",
+            "former",
+            "State",
+            "Dept",
+            ".",
+            "official",
+            "says"
+          ]
+        ],
+        "distractors": [
+          "changes",
+          "governments",
+          "officials",
+          "said",
+          "happens",
+          "nowadays"
+        ],
+        "notes": [
+          {
+            "word": "Changed",
+            "text": "'Changed' 是過去分詞作形容詞，修飾 'government'，表示「被改變的」或「變革後的」。",
+            "category": "其他"
+          },
+          {
+            "word": "could happen",
+            "text": "'could happen' 表示可能性，意為「可能發生」。",
+            "category": "時態"
+          },
+          {
+            "word": "any day now",
+            "text": "'any day now' 是一個片語，表示「隨時都可能發生」。",
+            "category": "其他"
+          },
+          {
+            "word": "says",
+            "text": "新聞標題常用現在式動詞 'says' 來引述發言，使報導聽起來更即時。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "How North Korea became the world’s most formidable hacking force",
+      "url": "https://edition.cnn.com/2026/11/29/asia/north-korea-hacking-capabilities-intl-hnk-dst",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "How North Korea became the world’s most formidable hacking force",
+        "sourceUrl": "https://edition.cnn.com/2026/11/29/asia/north-korea-hacking-capabilities-intl-hnk-dst",
+        "zh": "北韓如何成為世界上最厲害的駭客力量。",
+        "accepted": [
+          [
+            "How",
+            "North",
+            "Korea",
+            "became",
+            "the",
+            "world’s",
+            "most",
+            "formidable",
+            "hacking",
+            "force"
+          ]
+        ],
+        "distractors": [
+          "becomes",
+          "forces",
+          "hack",
+          "formidably",
+          "worlds",
+          "more"
+        ],
+        "notes": [
+          {
+            "word": "became",
+            "text": "'became' 是 'become' 的過去式，表示過去發生的轉變。",
+            "category": "時態"
+          },
+          {
+            "word": "the world’s",
+            "text": "'the world’s' 是所有格，表示「世界的」。",
+            "category": "其他"
+          },
+          {
+            "word": "most formidable",
+            "text": "'most formidable' 是最高級形容詞，表示「最厲害的」。",
+            "category": "其他"
+          },
+          {
+            "word": "hacking force",
+            "text": "'hacking' 作形容詞修飾 'force'，表示「駭客的」或「從事駭客活動的」。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "As many as 38,000 children taken from Ukraine to Russia during war, report finds",
+      "url": "https://edition.cnn.com/2026/11/29/politics/ukrainian-children-taken-russia-war",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "As many as 38,000 children taken from Ukraine to Russia during war, report finds",
+        "sourceUrl": "https://edition.cnn.com/2026/11/29/politics/ukrainian-children-taken-russia-war",
+        "zh": "一份報告發現，戰爭期間有多達38,000名兒童從烏克蘭被帶到俄羅斯。",
+        "accepted": [
+          [
+            "As",
+            "many",
+            "as",
+            "38,000",
+            "children",
+            "taken",
+            "from",
+            "Ukraine",
+            "to",
+            "Russia",
+            "during",
+            "war",
+            ",",
+            "report",
+            "finds"
+          ]
+        ],
+        "distractors": [
+          "take",
+          "child",
+          "reports",
+          "found",
+          "wars",
+          "much"
+        ],
+        "notes": [
+          {
+            "word": "As many as",
+            "text": "'As many as' 用於強調數量之多，意為「多達」。",
+            "category": "其他"
+          },
+          {
+            "word": "taken",
+            "text": "'taken' 是過去分詞，表示被動語態，即「被帶走」。",
+            "category": "其他"
+          },
+          {
+            "word": "during war",
+            "text": "介係詞 'during' 表示在某段時間內發生，此處指「在戰爭期間」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "finds",
+            "text": "新聞標題常用現在式動詞 'finds' 來描述報告的發現，使報導聽起來更即時。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Mike Love, Beach Boys’ co-founder and singer, dies at 85",
+      "url": "https://edition.cnn.com/2026/11/29/entertainment/mike-love-beach-boys-dies-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Mike Love, Beach Boys’ co-founder and singer, dies at 85",
+        "sourceUrl": "https://edition.cnn.com/2026/11/29/entertainment/mike-love-beach-boys-dies-hnk",
+        "zh": "沙灘男孩樂團的共同創辦人兼歌手麥克·洛夫逝世，享年85歲。",
+        "accepted": [
+          [
+            "Mike",
+            "Love",
+            ",",
+            "Beach",
+            "Boys’",
+            "co-founder",
+            "and",
+            "singer",
+            ",",
+            "dies",
+            "at",
+            "85"
+          ]
+        ],
+        "distractors": [
+          "died",
+          "singers",
+          "co-founders",
+          "boy",
+          "loves",
+          "at 85 years old"
+        ],
+        "notes": [
+          {
+            "word": "dies",
+            "text": "新聞標題常用現在式動詞 'dies' 來報導已發生的死亡事件，使報導聽起來更即時。",
+            "category": "時態"
+          },
+          {
+            "word": "Beach Boys’",
+            "text": "'Beach Boys’' 是所有格，表示「沙灘男孩樂團的」。",
+            "category": "其他"
+          },
+          {
+            "word": "co-founder and singer",
+            "text": "此處 'co-founder' 和 'singer' 是並列的名詞，描述 Mike Love 的兩個身份。",
+            "category": "其他"
+          },
+          {
+            "word": "at 85",
+            "text": "'at 85' 表示享年85歲。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Will AI kill the stop-motion star? This director says it’s up to you",
+      "url": "https://edition.cnn.com/2026/11/29/business/wildwood-stop-motion-animation-movies-ai-hollywood",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Will AI kill the stop-motion star? This director says it’s up to you",
+        "sourceUrl": "https://edition.cnn.com/2026/11/29/business/wildwood-stop-motion-animation-movies-ai-hollywood",
+        "zh": "人工智慧會扼殺定格動畫明星嗎？這位導演說這取決於你。",
+        "accepted": [
+          [
+            "Will",
+            "AI",
+            "kill",
+            "the",
+            "stop-motion",
+            "star",
+            "?",
+            "This",
+            "director",
+            "says",
+            "it’s",
+            "up",
+            "to",
+            "you"
+          ]
+        ],
+        "distractors": [
+          "killed",
+          "stars",
+          "directors",
+          "said",
+          "its",
+          "up to you to decide"
+        ],
+        "notes": [
+          {
+            "word": "Will kill",
+            "text": "'Will kill' 是未來式，表示對未來可能發生的事情的疑問。",
+            "category": "時態"
+          },
+          {
+            "word": "stop-motion",
+            "text": "'stop-motion' 是一個複合形容詞，修飾 'star'，表示「定格動畫的」。",
+            "category": "其他"
+          },
+          {
+            "word": "it’s up to you",
+            "text": "'it’s up to you' 是一個慣用語，意為「這取決於你」。",
+            "category": "其他"
+          },
+          {
+            "word": "says",
+            "text": "新聞標題常用現在式動詞 'says' 來引述發言，使報導聽起來更即時。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
+      "url": "https://edition.cnn.com/2026/11/28/sport/lakers-doncic-shoved-by-fan",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
+        "sourceUrl": "https://edition.cnn.com/2026/11/28/sport/lakers-doncic-shoved-by-fan",
+        "zh": "湖人隊球星盧卡·唐西奇被球迷推擠，安全人員在腕帶被扔後介入。",
+        "accepted": [
+          [
+            "Lakers",
+            "star",
+            "Luka",
+            "Dončić",
+            "shoved",
+            "by",
+            "fan",
+            ",",
+            "security",
+            "intervenes",
+            "following",
+            "wristband",
+            "toss"
+          ]
+        ],
+        "distractors": [
+          "shoves",
+          "fans",
+          "stars",
+          "intervened",
+          "tossed",
+          "following a wristband toss"
+        ],
+        "notes": [
+          {
+            "word": "shoved",
+            "text": "'shoved' 是過去式動詞，表示過去發生的動作，且為被動語態，即「被推擠」。",
+            "category": "時態"
+          },
+          {
+            "word": "by fan",
+            "text": "介係詞 'by' 在被動語態中表示動作的執行者，即「被球迷」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "intervenes",
+            "text": "新聞標題常用現在式動詞 'intervenes' 來報導已發生的事件，使報導聽起來更即時。",
+            "category": "時態"
+          },
+          {
+            "word": "following",
+            "text": "'following' 在此作介係詞，意為「在...之後」。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "I climbed a mountain to strengthen my bones. I came down free of my mother’s fear",
+      "url": "https://edition.cnn.com/2026/11/28/health/mountain-marathon-mother-cancer-osteopenia",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "I climbed a mountain to strengthen my bones. I came down free of my mother’s fear",
+        "sourceUrl": "https://edition.cnn.com/2026/11/28/health/mountain-marathon-mother-cancer-osteopenia",
+        "zh": "我爬了一座山來強化我的骨骼。我下來時擺脫了母親的恐懼。",
+        "accepted": [
+          [
+            "I",
+            "climbed",
+            "a",
+            "mountain",
+            "to",
+            "strengthen",
+            "my",
+            "bones",
+            ".",
+            "I",
+            "came",
+            "down",
+            "free",
+            "of",
+            "my",
+            "mother’s",
+            "fear"
+          ]
+        ],
+        "distractors": [
+          "climb",
+          "mountains",
+          "bone",
+          "strengthened",
+          "comes",
+          "freely"
+        ],
+        "notes": [
+          {
+            "word": "climbed",
+            "text": "'climbed' 是 'climb' 的過去式，表示過去完成的動作。",
+            "category": "時態"
+          },
+          {
+            "word": "to strengthen",
+            "text": "'to strengthen' 是不定詞片語，表示目的，即「為了強化」。",
+            "category": "其他"
+          },
+          {
+            "word": "came down",
+            "text": "'came down' 是 'come down' 的過去式，表示過去完成的動作。",
+            "category": "時態"
+          },
+          {
+            "word": "free of",
+            "text": "'free of' 是一個片語，意為「擺脫了...」、「沒有了...」。",
+            "category": "其他"
+          },
+          {
+            "word": "mother’s",
+            "text": "'mother’s' 是所有格，表示「母親的」。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "The 2028 Democratic draft campaigns are here – and they’re gunning for a few candidates",
+      "url": "https://edition.cnn.com/2026/11/29/politics/2028-democrats-draft-presidential-campaign",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "The 2028 Democratic draft campaigns are here – and they’re gunning for a few candidates",
+        "sourceUrl": "https://edition.cnn.com/2026/11/29/politics/2028-democrats-draft-presidential-campaign",
+        "zh": "2028年民主黨的競選草案已經出爐——他們正瞄準幾位候選人。",
+        "accepted": [
+          [
+            "The",
+            "2028",
+            "Democratic",
+            "draft",
+            "campaigns",
+            "are",
+            "here",
+            "–",
+            "and",
+            "they’re",
+            "gunning",
+            "for",
+            "a",
+            "few",
+            "candidates"
+          ]
+        ],
+        "distractors": [
+          "campaign",
+          "is",
+          "heres",
+          "candidate",
+          "gunned",
+          "few of"
+        ],
+        "notes": [
+          {
+            "word": "campaigns",
+            "text": "此處 'campaigns' 是複數名詞，指多個競選活動或計畫。",
+            "category": "單複數"
+          },
+          {
+            "word": "are here",
+            "text": "'are here' 表示「已經出爐」或「已經到來」，強調當前狀態。",
+            "category": "時態"
+          },
+          {
+            "word": "they’re gunning for",
+            "text": "'they’re gunning for' 是一個慣用語，意為「他們正瞄準」、「他們正努力爭取」。",
+            "category": "其他"
+          },
+          {
+            "word": "a few",
+            "text": "'a few' 表示「一些」、「幾個」，後面接可數名詞複數。",
+            "category": "其他"
           }
         ]
       }
@@ -141,501 +659,33 @@
           ]
         ],
         "distractors": [
-          "face",
           "faced",
-          "uncomfortably",
           "realities",
-          "in"
+          "uncomfortably",
+          "ahead of the 2028 election",
+          "face",
+          "newly"
         ],
         "notes": [
           {
             "word": "faces",
-            "text": "動詞「faces」使用現在式，表示這是JD Vance目前面臨的狀況。",
+            "text": "新聞標題常用現在式動詞 'faces' 來描述當前或即將發生的情況，使報導聽起來更即時。",
             "category": "時態"
+          },
+          {
+            "word": "an uncomfortable new reality",
+            "text": "'an uncomfortable new reality' 是一個名詞片語，'uncomfortable' 和 'new' 作形容詞修飾 'reality'。",
+            "category": "其他"
+          },
+          {
+            "word": "ahead of",
+            "text": "'ahead of' 是一個片語，意為「在...之前」。",
+            "category": "介係詞"
           },
           {
             "word": "an",
-            "text": "不定冠詞「an」用於修飾以母音開頭的形容詞「uncomfortable」。",
+            "text": "不定冠詞 'an' 用於以元音音素開頭的單數可數名詞前，此處 'uncomfortable' 以元音音素開頭。",
             "category": "冠詞"
-          },
-          {
-            "word": "uncomfortable",
-            "text": "形容詞「uncomfortable」修飾名詞「reality」，表示「令人不安的現實」。",
-            "category": "其他"
-          },
-          {
-            "word": "ahead of",
-            "text": "片語「ahead of」表示「在…之前」。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down",
-      "url": "https://edition.cnn.com/2026/11/27/world/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/world/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down",
-        "zh": "西班牙總理桑切斯曾挺身對抗川普。他自己的選民可能即將讓他下台。",
-        "accepted": [
-          [
-            "Spain’s",
-            "Sánchez",
-            "stood",
-            "up",
-            "against",
-            "Trump.",
-            "His",
-            "own",
-            "voters",
-            "may",
-            "be",
-            "about",
-            "to",
-            "bring",
-            "him",
-            "down"
-          ]
-        ],
-        "distractors": [
-          "stand",
-          "stands",
-          "voter",
-          "will",
-          "bringed"
-        ],
-        "notes": [
-          {
-            "word": "stood up",
-            "text": "「stood up against」是動詞片語的過去式，表示「過去曾挺身對抗」。",
-            "category": "時態"
-          },
-          {
-            "word": "against",
-            "text": "介係詞「against」表示「對抗、反對」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "may be about to",
-            "text": "「may be about to」表示「可能即將發生」，強調可能性和即將性。",
-            "category": "其他"
-          },
-          {
-            "word": "bring him down",
-            "text": "片語動詞「bring down」表示「使…下台、推翻」。",
-            "category": "其他"
-          },
-          {
-            "word": "voters",
-            "text": "「voters」是複數名詞，表示「多位選民」。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Spanish voters reflect on their choices ahead of elections",
-      "url": "https://edition.cnn.com/2026/11/28/world/video/spain-election-madrid-mosquera-latam-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Spanish voters reflect on their choices ahead of elections",
-        "sourceUrl": "https://edition.cnn.com/2026/11/28/world/video/spain-election-madrid-mosquera-latam-intl",
-        "zh": "西班牙選民在選舉前反思他們的選擇。",
-        "accepted": [
-          [
-            "Spanish",
-            "voters",
-            "reflect",
-            "on",
-            "their",
-            "choices",
-            "ahead",
-            "of",
-            "elections"
-          ]
-        ],
-        "distractors": [
-          "voter",
-          "reflected",
-          "choice",
-          "in",
-          "election"
-        ],
-        "notes": [
-          {
-            "word": "voters",
-            "text": "「voters」是複數名詞，表示「多位選民」。",
-            "category": "單複數"
-          },
-          {
-            "word": "reflect on",
-            "text": "片語動詞「reflect on」表示「反思、思考」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "choices",
-            "text": "「choices」是複數名詞，表示「多個選擇」。",
-            "category": "單複數"
-          },
-          {
-            "word": "ahead of",
-            "text": "片語「ahead of」表示「在…之前」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "elections",
-            "text": "「elections」是複數名詞，表示「多場選舉」或「選舉活動」。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
-      "url": "https://edition.cnn.com/2026/11/28/us/earthquake-california",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
-        "sourceUrl": "https://edition.cnn.com/2026/11/28/us/earthquake-california",
-        "zh": "初步5.0級地震襲擊洛杉磯附近海岸後，感受到多次餘震。",
-        "accepted": [
-          [
-            "Numerous",
-            "aftershocks",
-            "felt",
-            "after",
-            "preliminary",
-            "5.0",
-            "earthquake",
-            "strikes",
-            "off",
-            "the",
-            "coast",
-            "near",
-            "Los",
-            "Angeles"
-          ]
-        ],
-        "distractors": [
-          "aftershock",
-          "feels",
-          "strike",
-          "striking",
-          "on"
-        ],
-        "notes": [
-          {
-            "word": "Numerous",
-            "text": "「Numerous」是形容詞，表示「大量的、許多的」，修飾複數名詞「aftershocks」。",
-            "category": "其他"
-          },
-          {
-            "word": "aftershocks",
-            "text": "「aftershocks」是複數名詞，表示「多次餘震」。",
-            "category": "單複數"
-          },
-          {
-            "word": "felt",
-            "text": "「felt」是動詞「feel」的過去分詞，此處為被動語態的省略形式，表示「被感受到」。",
-            "category": "時態"
-          },
-          {
-            "word": "strikes",
-            "text": "動詞「strikes」使用現在式，表示這是新聞報導的即時事件。",
-            "category": "時態"
-          },
-          {
-            "word": "off the coast",
-            "text": "片語「off the coast」表示「在海岸外」。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "What we know about the Princess of Wales’ new documentary",
-      "url": "https://edition.cnn.com/2026/11/27/uk/kate-princess-of-wales-heal-cancer-documentary-gbr-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "What we know about the Princess of Wales’ new documentary",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/uk/kate-princess-of-wales-heal-cancer-documentary-gbr-intl",
-        "zh": "我們對威爾斯王妃新紀錄片的了解。",
-        "accepted": [
-          [
-            "What",
-            "we",
-            "know",
-            "about",
-            "the",
-            "Princess",
-            "of",
-            "Wales’",
-            "new",
-            "documentary"
-          ]
-        ],
-        "distractors": [
-          "knew",
-          "knowing",
-          "a",
-          "documentaries",
-          "from"
-        ],
-        "notes": [
-          {
-            "word": "What",
-            "text": "「What」在此引導一個名詞子句，作為句子的主語，表示「我們所知道的事情」。",
-            "category": "其他"
-          },
-          {
-            "word": "know",
-            "text": "動詞「know」使用現在式，表示「我們現在知道」的資訊。",
-            "category": "時態"
-          },
-          {
-            "word": "about",
-            "text": "介係詞「about」表示「關於…」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞「the」用於特指「威爾斯王妃」。",
-            "category": "冠詞"
-          },
-          {
-            "word": "Wales’",
-            "text": "「Wales’」是所有格形式，表示「威爾斯王妃的」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
-      "url": "https://edition.cnn.com/2026/11/28/sport/lakers-doncic-shoved-by-fan",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
-        "sourceUrl": "https://edition.cnn.com/2026/11/28/sport/lakers-doncic-shoved-by-fan",
-        "zh": "我爬了一座山來強化我的骨骼。我下來時擺脫了母親的恐懼。",
-        "accepted": [
-          [
-            "I",
-            "climbed",
-            "a",
-            "mountain",
-            "to",
-            "strengthen",
-            "my",
-            "bones.",
-            "I",
-            "came",
-            "down",
-            "free",
-            "of",
-            "my",
-            "mother’s",
-            "fear"
-          ]
-        ],
-        "distractors": [
-          "climb",
-          "climbing",
-          "bone",
-          "come",
-          "freed"
-        ],
-        "notes": [
-          {
-            "word": "climbed",
-            "text": "動詞「climbed」使用過去式，表示「過去爬山」的動作。",
-            "category": "時態"
-          },
-          {
-            "word": "a",
-            "text": "不定冠詞「a」用於修飾單數可數名詞「mountain」。",
-            "category": "冠詞"
-          },
-          {
-            "word": "to strengthen",
-            "text": "「to strengthen」是不定詞片語，表示目的，即「為了強化」。",
-            "category": "其他"
-          },
-          {
-            "word": "bones",
-            "text": "「bones」是複數名詞，表示「多根骨骼」。",
-            "category": "單複數"
-          },
-          {
-            "word": "came down",
-            "text": "片語動詞「came down」使用過去式，表示「下來」的動作。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "I climbed a mountain to strengthen my bones. I came down free of my mother’s fear",
-      "url": "https://edition.cnn.com/2026/11/28/health/mountain-marathon-mother-cancer-osteopenia",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "I climbed a mountain to strengthen my bones. I came down free of my mother’s fear",
-        "sourceUrl": "https://edition.cnn.com/2026/11/28/health/mountain-marathon-mother-cancer-osteopenia",
-        "zh": "DJ Diplo在牙買加的獨家度假勝地內部。",
-        "accepted": [
-          [
-            "Inside",
-            "DJ",
-            "Diplo’s",
-            "exclusive",
-            "Jamaican",
-            "retreat"
-          ]
-        ],
-        "distractors": [
-          "outside",
-          "exclusively",
-          "retreats",
-          "a",
-          "the"
-        ],
-        "notes": [
-          {
-            "word": "Inside",
-            "text": "「Inside」在此作介係詞，表示「在…內部」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "Diplo’s",
-            "text": "「Diplo’s」是所有格形式，表示「Diplo的」。",
-            "category": "其他"
-          },
-          {
-            "word": "exclusive",
-            "text": "形容詞「exclusive」修飾名詞「retreat」，表示「獨家的、專屬的」。",
-            "category": "其他"
-          },
-          {
-            "word": "Jamaican",
-            "text": "「Jamaican」是形容詞，表示「牙買加的」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Inside DJ Diplo’s exclusive Jamaican retreat",
-      "url": "https://edition.cnn.com/2026/11/27/travel/video/diplo-jamaican-retreat-seasons-spc-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Inside DJ Diplo’s exclusive Jamaican retreat",
-        "sourceUrl": "https://edition.cnn.com/2026/11/27/travel/video/diplo-jamaican-retreat-seasons-spc-vrtc",
-        "zh": "隨著美國壓力收緊，物價上漲打擊伊朗人。",
-        "accepted": [
-          [
-            "Rising",
-            "prices",
-            "hit",
-            "Iranians",
-            "as",
-            "US",
-            "pressure",
-            "tightens"
-          ]
-        ],
-        "distractors": [
-          "rise",
-          "rose",
-          "price",
-          "hits",
-          "tighten"
-        ],
-        "notes": [
-          {
-            "word": "Rising",
-            "text": "「Rising」是現在分詞作形容詞，修飾「prices」，表示「正在上漲的」。",
-            "category": "其他"
-          },
-          {
-            "word": "prices",
-            "text": "「prices」是複數名詞，表示「多種物價」。",
-            "category": "單複數"
-          },
-          {
-            "word": "hit",
-            "text": "動詞「hit」使用現在式，表示這是持續發生的狀況。",
-            "category": "時態"
-          },
-          {
-            "word": "Iranians",
-            "text": "「Iranians」是複數名詞，表示「伊朗人」。",
-            "category": "單複數"
-          },
-          {
-            "word": "tightens",
-            "text": "動詞「tightens」使用現在式，表示美國壓力「正在收緊」。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Rising prices hit Iranians as US pressure tightens",
-      "url": "https://edition.cnn.com/2026/11/28/world/video/tehran-rising-prices-iranians-intldsk",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Rising prices hit Iranians as US pressure tightens",
-        "sourceUrl": "https://edition.cnn.com/2026/11/28/world/video/tehran-rising-prices-iranians-intldsk",
-        "zh": "伊朗大使告訴CNN，伊朗願意與美國談判。",
-        "accepted": [
-          [
-            "Iranian",
-            "ambassador",
-            "tells",
-            "CNN",
-            "Iran",
-            "is",
-            "willing",
-            "to",
-            "negotiate",
-            "with",
-            "US"
-          ]
-        ],
-        "distractors": [
-          "told",
-          "tell",
-          "ambassadors",
-          "was",
-          "negotiated"
-        ],
-        "notes": [
-          {
-            "word": "tells",
-            "text": "動詞「tells」使用現在式，表示這是新聞報導的即時訊息或現況。",
-            "category": "時態"
-          },
-          {
-            "word": "is",
-            "text": "動詞「is」使用現在式，表示伊朗「現在是」願意談判的。",
-            "category": "時態"
-          },
-          {
-            "word": "willing to",
-            "text": "片語「willing to」表示「願意做某事」。",
-            "category": "其他"
-          },
-          {
-            "word": "negotiate",
-            "text": "「negotiate」是動詞原形，跟在「to」後面，表示「談判」。",
-            "category": "其他"
-          },
-          {
-            "word": "with",
-            "text": "介係詞「with」表示「與…一起」。",
-            "category": "介係詞"
           }
         ]
       }
