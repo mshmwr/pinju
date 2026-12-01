@@ -1,690 +1,686 @@
 {
-  "date": "2026-11-30",
-  "fetchedAt": "2026-11-30T01:52:18.828Z",
+  "date": "2026-12-01",
+  "fetchedAt": "2026-12-01T09:19:27.225Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "Conservatives win Spain’s election but need far right to govern, ending 8 years of PM Sánchez",
-      "url": "https://edition.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
+      "en": "The Nvidia scandal is outpacing Trump’s efforts to control it",
+      "url": "https://edition.cnn.com/2026/12/01/politics/jensen-huang-republicans-congress",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Conservatives win Spain’s election but need far right to govern, ending 8 years of PM Sánchez",
-        "sourceUrl": "https://edition.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
-        "zh": "保守黨贏得西班牙大選，但需要極右翼才能執政，結束了桑切斯首相的八年任期。",
-        "accepted": [
-          [
-            "Conservatives",
-            "win",
-            "Spain’s",
-            "election",
-            "but",
-            "need",
-            "far",
-            "right",
-            "to",
-            "govern",
-            ",",
-            "ending",
-            "8",
-            "years",
-            "of",
-            "PM",
-            "Sánchez"
-          ]
-        ],
-        "distractors": [
-          "won",
-          "needs",
-          "governs",
-          "end",
-          "year",
-          "rightly"
-        ],
-        "notes": [
-          {
-            "word": "win",
-            "text": "此處使用現在式 'win' 是新聞標題常見的寫法，表示已發生的事件，但語氣更為即時。",
-            "category": "時態"
-          },
-          {
-            "word": "ending",
-            "text": "'ending' 是現在分詞，用來表示結果或伴隨的動作，修飾前面的主句。",
-            "category": "其他"
-          },
-          {
-            "word": "to govern",
-            "text": "'to govern' 是不定詞片語，表示目的，即「為了執政」。",
-            "category": "其他"
-          },
-          {
-            "word": "8 years",
-            "text": "數字 '8' 後面接 'years'，表示複數年。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Israeli leadership rival Eisenkot rebuffs Netanyahu’s power-sharing plan",
-      "url": "https://edition.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Israeli leadership rival Eisenkot rebuffs Netanyahu’s power-sharing plan",
-        "sourceUrl": "https://edition.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
-        "zh": "以色列領導層競爭對手艾森科特拒絕了內塔尼亞胡的權力分享計畫。",
-        "accepted": [
-          [
-            "Israeli",
-            "leadership",
-            "rival",
-            "Eisenkot",
-            "rebuffs",
-            "Netanyahu’s",
-            "power-sharing",
-            "plan"
-          ]
-        ],
-        "distractors": [
-          "rebuffed",
-          "rivalry",
-          "plans",
-          "power",
-          "share",
-          "leadership’s"
-        ],
-        "notes": [
-          {
-            "word": "rebuffs",
-            "text": "新聞標題常用現在式動詞來描述已發生的事件，使報導聽起來更即時。",
-            "category": "時態"
-          },
-          {
-            "word": "Netanyahu’s",
-            "text": "'Netanyahu’s' 是所有格，表示「內塔尼亞胡的」。",
-            "category": "其他"
-          },
-          {
-            "word": "power-sharing",
-            "text": "'power-sharing' 是一個複合形容詞，修飾 'plan'，表示「權力分享的」。",
-            "category": "其他"
-          },
-          {
-            "word": "rival",
-            "text": "'rival' 在此作名詞，指「競爭對手」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Netanyahu’s last-minute pitch falls flat with rival",
-      "url": "https://edition.cnn.com/2026/11/29/world/video/netanyahus-last-minute-pitch-falls-flat-with-rival-digvid-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Netanyahu’s last-minute pitch falls flat with rival",
-        "sourceUrl": "https://edition.cnn.com/2026/11/29/world/video/netanyahus-last-minute-pitch-falls-flat-with-rival-digvid-vrtc",
-        "zh": "內塔尼亞胡的最後一刻提議與競爭對手意見不合，未能奏效。",
-        "accepted": [
-          [
-            "Netanyahu’s",
-            "last-minute",
-            "pitch",
-            "falls",
-            "flat",
-            "with",
-            "rival"
-          ]
-        ],
-        "distractors": [
-          "fell",
-          "pitches",
-          "rivals",
-          "flats",
-          "last",
-          "minutes"
-        ],
-        "notes": [
-          {
-            "word": "falls flat",
-            "text": "'falls flat' 是一個慣用語，意為「未能奏效」、「失敗」。",
-            "category": "其他"
-          },
-          {
-            "word": "last-minute",
-            "text": "'last-minute' 是一個複合形容詞，表示「最後一刻的」。",
-            "category": "其他"
-          },
-          {
-            "word": "with",
-            "text": "介係詞 'with' 在此表示「與...意見不合」或「在...面前」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "pitch",
-            "text": "在此句中，'pitch' 作名詞，意為「提議」或「推銷」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Changed government in Israel ‘could happen any day now,’ former State Dept. official says",
-      "url": "https://edition.cnn.com/2026/11/29/world/video/israel-netanyahu-eisenkot-meeting-power-sharing-joel-rubin-intv-nrtf",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Changed government in Israel ‘could happen any day now,’ former State Dept. official says",
-        "sourceUrl": "https://edition.cnn.com/2026/11/29/world/video/israel-netanyahu-eisenkot-meeting-power-sharing-joel-rubin-intv-nrtf",
-        "zh": "一位前國務院官員表示，以色列政府的變革「隨時都可能發生」。",
-        "accepted": [
-          [
-            "Changed",
-            "government",
-            "in",
-            "Israel",
-            "‘could",
-            "happen",
-            "any",
-            "day",
-            "now",
-            ",’",
-            "former",
-            "State",
-            "Dept",
-            ".",
-            "official",
-            "says"
-          ]
-        ],
-        "distractors": [
-          "changes",
-          "governments",
-          "officials",
-          "said",
-          "happens",
-          "nowadays"
-        ],
-        "notes": [
-          {
-            "word": "Changed",
-            "text": "'Changed' 是過去分詞作形容詞，修飾 'government'，表示「被改變的」或「變革後的」。",
-            "category": "其他"
-          },
-          {
-            "word": "could happen",
-            "text": "'could happen' 表示可能性，意為「可能發生」。",
-            "category": "時態"
-          },
-          {
-            "word": "any day now",
-            "text": "'any day now' 是一個片語，表示「隨時都可能發生」。",
-            "category": "其他"
-          },
-          {
-            "word": "says",
-            "text": "新聞標題常用現在式動詞 'says' 來引述發言，使報導聽起來更即時。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "How North Korea became the world’s most formidable hacking force",
-      "url": "https://edition.cnn.com/2026/11/29/asia/north-korea-hacking-capabilities-intl-hnk-dst",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "How North Korea became the world’s most formidable hacking force",
-        "sourceUrl": "https://edition.cnn.com/2026/11/29/asia/north-korea-hacking-capabilities-intl-hnk-dst",
-        "zh": "北韓如何成為世界上最厲害的駭客力量。",
-        "accepted": [
-          [
-            "How",
-            "North",
-            "Korea",
-            "became",
-            "the",
-            "world’s",
-            "most",
-            "formidable",
-            "hacking",
-            "force"
-          ]
-        ],
-        "distractors": [
-          "becomes",
-          "forces",
-          "hack",
-          "formidably",
-          "worlds",
-          "more"
-        ],
-        "notes": [
-          {
-            "word": "became",
-            "text": "'became' 是 'become' 的過去式，表示過去發生的轉變。",
-            "category": "時態"
-          },
-          {
-            "word": "the world’s",
-            "text": "'the world’s' 是所有格，表示「世界的」。",
-            "category": "其他"
-          },
-          {
-            "word": "most formidable",
-            "text": "'most formidable' 是最高級形容詞，表示「最厲害的」。",
-            "category": "其他"
-          },
-          {
-            "word": "hacking force",
-            "text": "'hacking' 作形容詞修飾 'force'，表示「駭客的」或「從事駭客活動的」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "As many as 38,000 children taken from Ukraine to Russia during war, report finds",
-      "url": "https://edition.cnn.com/2026/11/29/politics/ukrainian-children-taken-russia-war",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "As many as 38,000 children taken from Ukraine to Russia during war, report finds",
-        "sourceUrl": "https://edition.cnn.com/2026/11/29/politics/ukrainian-children-taken-russia-war",
-        "zh": "一份報告發現，戰爭期間有多達38,000名兒童從烏克蘭被帶到俄羅斯。",
-        "accepted": [
-          [
-            "As",
-            "many",
-            "as",
-            "38,000",
-            "children",
-            "taken",
-            "from",
-            "Ukraine",
-            "to",
-            "Russia",
-            "during",
-            "war",
-            ",",
-            "report",
-            "finds"
-          ]
-        ],
-        "distractors": [
-          "take",
-          "child",
-          "reports",
-          "found",
-          "wars",
-          "much"
-        ],
-        "notes": [
-          {
-            "word": "As many as",
-            "text": "'As many as' 用於強調數量之多，意為「多達」。",
-            "category": "其他"
-          },
-          {
-            "word": "taken",
-            "text": "'taken' 是過去分詞，表示被動語態，即「被帶走」。",
-            "category": "其他"
-          },
-          {
-            "word": "during war",
-            "text": "介係詞 'during' 表示在某段時間內發生，此處指「在戰爭期間」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "finds",
-            "text": "新聞標題常用現在式動詞 'finds' 來描述報告的發現，使報導聽起來更即時。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Mike Love, Beach Boys’ co-founder and singer, dies at 85",
-      "url": "https://edition.cnn.com/2026/11/29/entertainment/mike-love-beach-boys-dies-hnk",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Mike Love, Beach Boys’ co-founder and singer, dies at 85",
-        "sourceUrl": "https://edition.cnn.com/2026/11/29/entertainment/mike-love-beach-boys-dies-hnk",
-        "zh": "沙灘男孩樂團的共同創辦人兼歌手麥克·洛夫逝世，享年85歲。",
-        "accepted": [
-          [
-            "Mike",
-            "Love",
-            ",",
-            "Beach",
-            "Boys’",
-            "co-founder",
-            "and",
-            "singer",
-            ",",
-            "dies",
-            "at",
-            "85"
-          ]
-        ],
-        "distractors": [
-          "died",
-          "singers",
-          "co-founders",
-          "boy",
-          "loves",
-          "at 85 years old"
-        ],
-        "notes": [
-          {
-            "word": "dies",
-            "text": "新聞標題常用現在式動詞 'dies' 來報導已發生的死亡事件，使報導聽起來更即時。",
-            "category": "時態"
-          },
-          {
-            "word": "Beach Boys’",
-            "text": "'Beach Boys’' 是所有格，表示「沙灘男孩樂團的」。",
-            "category": "其他"
-          },
-          {
-            "word": "co-founder and singer",
-            "text": "此處 'co-founder' 和 'singer' 是並列的名詞，描述 Mike Love 的兩個身份。",
-            "category": "其他"
-          },
-          {
-            "word": "at 85",
-            "text": "'at 85' 表示享年85歲。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Will AI kill the stop-motion star? This director says it’s up to you",
-      "url": "https://edition.cnn.com/2026/11/29/business/wildwood-stop-motion-animation-movies-ai-hollywood",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Will AI kill the stop-motion star? This director says it’s up to you",
-        "sourceUrl": "https://edition.cnn.com/2026/11/29/business/wildwood-stop-motion-animation-movies-ai-hollywood",
-        "zh": "人工智慧會扼殺定格動畫明星嗎？這位導演說這取決於你。",
-        "accepted": [
-          [
-            "Will",
-            "AI",
-            "kill",
-            "the",
-            "stop-motion",
-            "star",
-            "?",
-            "This",
-            "director",
-            "says",
-            "it’s",
-            "up",
-            "to",
-            "you"
-          ]
-        ],
-        "distractors": [
-          "killed",
-          "stars",
-          "directors",
-          "said",
-          "its",
-          "up to you to decide"
-        ],
-        "notes": [
-          {
-            "word": "Will kill",
-            "text": "'Will kill' 是未來式，表示對未來可能發生的事情的疑問。",
-            "category": "時態"
-          },
-          {
-            "word": "stop-motion",
-            "text": "'stop-motion' 是一個複合形容詞，修飾 'star'，表示「定格動畫的」。",
-            "category": "其他"
-          },
-          {
-            "word": "it’s up to you",
-            "text": "'it’s up to you' 是一個慣用語，意為「這取決於你」。",
-            "category": "其他"
-          },
-          {
-            "word": "says",
-            "text": "新聞標題常用現在式動詞 'says' 來引述發言，使報導聽起來更即時。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
-      "url": "https://edition.cnn.com/2026/11/28/sport/lakers-doncic-shoved-by-fan",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
-        "sourceUrl": "https://edition.cnn.com/2026/11/28/sport/lakers-doncic-shoved-by-fan",
-        "zh": "湖人隊球星盧卡·唐西奇被球迷推擠，安全人員在腕帶被扔後介入。",
-        "accepted": [
-          [
-            "Lakers",
-            "star",
-            "Luka",
-            "Dončić",
-            "shoved",
-            "by",
-            "fan",
-            ",",
-            "security",
-            "intervenes",
-            "following",
-            "wristband",
-            "toss"
-          ]
-        ],
-        "distractors": [
-          "shoves",
-          "fans",
-          "stars",
-          "intervened",
-          "tossed",
-          "following a wristband toss"
-        ],
-        "notes": [
-          {
-            "word": "shoved",
-            "text": "'shoved' 是過去式動詞，表示過去發生的動作，且為被動語態，即「被推擠」。",
-            "category": "時態"
-          },
-          {
-            "word": "by fan",
-            "text": "介係詞 'by' 在被動語態中表示動作的執行者，即「被球迷」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "intervenes",
-            "text": "新聞標題常用現在式動詞 'intervenes' 來報導已發生的事件，使報導聽起來更即時。",
-            "category": "時態"
-          },
-          {
-            "word": "following",
-            "text": "'following' 在此作介係詞，意為「在...之後」。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "I climbed a mountain to strengthen my bones. I came down free of my mother’s fear",
-      "url": "https://edition.cnn.com/2026/11/28/health/mountain-marathon-mother-cancer-osteopenia",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "I climbed a mountain to strengthen my bones. I came down free of my mother’s fear",
-        "sourceUrl": "https://edition.cnn.com/2026/11/28/health/mountain-marathon-mother-cancer-osteopenia",
-        "zh": "我爬了一座山來強化我的骨骼。我下來時擺脫了母親的恐懼。",
-        "accepted": [
-          [
-            "I",
-            "climbed",
-            "a",
-            "mountain",
-            "to",
-            "strengthen",
-            "my",
-            "bones",
-            ".",
-            "I",
-            "came",
-            "down",
-            "free",
-            "of",
-            "my",
-            "mother’s",
-            "fear"
-          ]
-        ],
-        "distractors": [
-          "climb",
-          "mountains",
-          "bone",
-          "strengthened",
-          "comes",
-          "freely"
-        ],
-        "notes": [
-          {
-            "word": "climbed",
-            "text": "'climbed' 是 'climb' 的過去式，表示過去完成的動作。",
-            "category": "時態"
-          },
-          {
-            "word": "to strengthen",
-            "text": "'to strengthen' 是不定詞片語，表示目的，即「為了強化」。",
-            "category": "其他"
-          },
-          {
-            "word": "came down",
-            "text": "'came down' 是 'come down' 的過去式，表示過去完成的動作。",
-            "category": "時態"
-          },
-          {
-            "word": "free of",
-            "text": "'free of' 是一個片語，意為「擺脫了...」、「沒有了...」。",
-            "category": "其他"
-          },
-          {
-            "word": "mother’s",
-            "text": "'mother’s' 是所有格，表示「母親的」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "The 2028 Democratic draft campaigns are here – and they’re gunning for a few candidates",
-      "url": "https://edition.cnn.com/2026/11/29/politics/2028-democrats-draft-presidential-campaign",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "The 2028 Democratic draft campaigns are here – and they’re gunning for a few candidates",
-        "sourceUrl": "https://edition.cnn.com/2026/11/29/politics/2028-democrats-draft-presidential-campaign",
-        "zh": "2028年民主黨的競選草案已經出爐——他們正瞄準幾位候選人。",
+        "sourceEn": "The Nvidia scandal is outpacing Trump’s efforts to control it",
+        "sourceUrl": "https://edition.cnn.com/2026/12/01/politics/jensen-huang-republicans-congress",
+        "zh": "輝達的醜聞發展速度超越了川普控制它的努力。",
         "accepted": [
           [
             "The",
-            "2028",
-            "Democratic",
-            "draft",
-            "campaigns",
-            "are",
-            "here",
-            "–",
-            "and",
-            "they’re",
-            "gunning",
-            "for",
-            "a",
-            "few",
-            "candidates"
+            "Nvidia",
+            "scandal",
+            "is",
+            "outpacing",
+            "Trump’s",
+            "efforts",
+            "to",
+            "control",
+            "it"
           ]
         ],
         "distractors": [
-          "campaign",
-          "is",
-          "heres",
-          "candidate",
-          "gunned",
-          "few of"
+          "a",
+          "an",
+          "for",
+          "with",
+          "from",
+          "on"
         ],
         "notes": [
           {
-            "word": "campaigns",
-            "text": "此處 'campaigns' 是複數名詞，指多個競選活動或計畫。",
-            "category": "單複數"
-          },
-          {
-            "word": "are here",
-            "text": "'are here' 表示「已經出爐」或「已經到來」，強調當前狀態。",
+            "word": "outpacing",
+            "text": "動詞 'outpace' 意為『超越…的速度』或『比…進展快』，這裡用現在進行式 'is outpacing' 表示正在發生的動作。",
             "category": "時態"
           },
           {
-            "word": "they’re gunning for",
-            "text": "'they’re gunning for' 是一個慣用語，意為「他們正瞄準」、「他們正努力爭取」。",
+            "word": "Trump’s",
+            "text": "這裡的 'Trump’s' 是所有格，表示『川普的』，修飾後面的名詞 'efforts'。",
             "category": "其他"
           },
           {
-            "word": "a few",
-            "text": "'a few' 表示「一些」、「幾個」，後面接可數名詞複數。",
+            "word": "to control",
+            "text": "'to control' 是不定詞片語，在這裡作目的狀語，表示『為了控制』。",
+            "category": "其他"
+          },
+          {
+            "word": "it",
+            "text": "代名詞 'it' 在這裡指代前面的『Nvidia scandal』（輝達醜聞）。",
             "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "JD Vance faces an uncomfortable new reality ahead of 2028",
-      "url": "https://edition.cnn.com/2026/11/28/politics/trump-maga-movement-successor-republicans",
+      "en": "Top Democrat angrily claims Republican excluded key committee from Jensen Huang testimony",
+      "url": "https://edition.cnn.com/2026/11/30/politics/jensen-huang-nvidia-congress",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "JD Vance faces an uncomfortable new reality ahead of 2028",
-        "sourceUrl": "https://edition.cnn.com/2026/11/28/politics/trump-maga-movement-successor-republicans",
-        "zh": "JD Vance在2028年之前面臨一個令人不安的新現實。",
+        "sourceEn": "Top Democrat angrily claims Republican excluded key committee from Jensen Huang testimony",
+        "sourceUrl": "https://edition.cnn.com/2026/11/30/politics/jensen-huang-nvidia-congress",
+        "zh": "一位民主黨高層憤怒地聲稱，共和黨將一個關鍵委員會排除在黃仁勳的證詞之外。",
         "accepted": [
           [
-            "JD",
-            "Vance",
-            "faces",
-            "an",
-            "uncomfortable",
-            "new",
-            "reality",
-            "ahead",
-            "of",
-            "2028"
+            "Top",
+            "Democrat",
+            "angrily",
+            "claims",
+            "Republican",
+            "excluded",
+            "key",
+            "committee",
+            "from",
+            "Jensen",
+            "Huang",
+            "testimony"
           ]
         ],
         "distractors": [
-          "faced",
-          "realities",
-          "uncomfortably",
-          "ahead of the 2028 election",
-          "face",
-          "newly"
+          "a",
+          "an",
+          "the",
+          "in",
+          "on",
+          "at"
         ],
         "notes": [
           {
-            "word": "faces",
-            "text": "新聞標題常用現在式動詞 'faces' 來描述當前或即將發生的情況，使報導聽起來更即時。",
-            "category": "時態"
-          },
-          {
-            "word": "an uncomfortable new reality",
-            "text": "'an uncomfortable new reality' 是一個名詞片語，'uncomfortable' 和 'new' 作形容詞修飾 'reality'。",
+            "word": "angrily",
+            "text": "副詞 'angrily' 修飾動詞 'claims'，表示『憤怒地聲稱』。",
             "category": "其他"
           },
           {
-            "word": "ahead of",
-            "text": "'ahead of' 是一個片語，意為「在...之前」。",
+            "word": "excluded",
+            "text": "動詞 'exclude' 意為『排除、不包括』，這裡用過去式 'excluded'。",
+            "category": "時態"
+          },
+          {
+            "word": "from",
+            "text": "介係詞 'from' 在這裡表示『從…中排除』，構成 'exclude... from...' 的結構。",
             "category": "介係詞"
           },
           {
+            "word": "testimony",
+            "text": "名詞 'testimony' 意為『證詞、證言』，在這裡指黃仁勳的證詞。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "GOP Senator shares what he plans to ask Jensen Huang during Capitol Hill testimony",
+      "url": "https://edition.cnn.com/2026/11/30/politics/video/gop-nvidia-ceo-jensen-huang-capitol-lead-jake-tapper",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "GOP Senator shares what he plans to ask Jensen Huang during Capitol Hill testimony",
+        "sourceUrl": "https://edition.cnn.com/2026/11/30/politics/video/gop-nvidia-ceo-jensen-huang-capitol-lead-jake-tapper",
+        "zh": "共和黨參議員分享了他計劃在國會山作證期間向黃仁勳提出的問題。",
+        "accepted": [
+          [
+            "GOP",
+            "Senator",
+            "shares",
+            "what",
+            "he",
+            "plans",
+            "to",
+            "ask",
+            "Jensen",
+            "Huang",
+            "during",
+            "Capitol",
+            "Hill",
+            "testimony"
+          ]
+        ],
+        "distractors": [
+          "a",
+          "an",
+          "the",
+          "for",
+          "with",
+          "on"
+        ],
+        "notes": [
+          {
+            "word": "shares",
+            "text": "動詞 'share' 意為『分享』，這裡用第三人稱單數現在式 'shares'。",
+            "category": "時態"
+          },
+          {
+            "word": "what",
+            "text": "關係代名詞 'what' 在這裡引導一個名詞子句，作 'shares' 的受詞，表示『他計劃問什麼』。",
+            "category": "其他"
+          },
+          {
+            "word": "plans to ask",
+            "text": "'plan to' 意為『計劃做某事』，後面接動詞原形 'ask'。",
+            "category": "其他"
+          },
+          {
+            "word": "during",
+            "text": "介係詞 'during' 表示『在…期間』，後面接名詞片語 'Capitol Hill testimony'。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Weeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters",
+      "url": "https://edition.cnn.com/2026/12/01/asia/weeks-after-hosting-trump-north-koreas-kim-gets-red-carpet-treatment-in-china-intl-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Weeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters",
+        "sourceUrl": "https://edition.cnn.com/2026/12/01/asia/weeks-after-hosting-trump-north-koreas-kim-gets-red-carpet-treatment-in-china-intl-hnk",
+        "zh": "在冷落川普數週後，北韓的金正恩在中國獲得了紅毯待遇。這就是為什麼這很重要。",
+        "accepted": [
+          [
+            "Weeks",
+            "after",
+            "ghosting",
+            "Trump",
+            "North",
+            "Korea’s",
+            "Kim",
+            "gets",
+            "the",
+            "red",
+            "carpet",
+            "treatment",
+            "in",
+            "China",
+            "Here’s",
+            "why",
+            "that",
+            "matters"
+          ]
+        ],
+        "distractors": [
+          "a",
+          "an",
+          "for",
+          "with",
+          "on",
+          "at"
+        ],
+        "notes": [
+          {
+            "word": "Weeks after",
+            "text": "『Weeks after...』表示『在…數週之後』，強調時間的間隔。",
+            "category": "其他"
+          },
+          {
+            "word": "ghosting",
+            "text": "動詞 'ghost' 在這裡作動名詞，意為『突然斷絕聯繫、冷落』，通常指在人際關係中突然消失。",
+            "category": "其他"
+          },
+          {
+            "word": "gets",
+            "text": "動詞 'get' 意為『獲得』，這裡用第三人稱單數現在式 'gets'。",
+            "category": "時態"
+          },
+          {
+            "word": "the red carpet treatment",
+            "text": "『the red carpet treatment』是一個慣用語，意為『紅毯待遇』，指受到隆重、熱情的接待。",
+            "category": "冠詞"
+          },
+          {
+            "word": "Here’s why that matters",
+            "text": "『Here’s why...』是一個常用句型，表示『這就是為什麼…』，引導解釋原因。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Train believed to be carrying Kim Jong Un arrives in Beijing",
+      "url": "https://edition.cnn.com/2026/12/01/world/video/train-believed-to-be-carrying-kim-jong-un-arrives-in-beijing-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Train believed to be carrying Kim Jong Un arrives in Beijing",
+        "sourceUrl": "https://edition.cnn.com/2026/12/01/world/video/train-believed-to-be-carrying-kim-jong-un-arrives-in-beijing-vrtc",
+        "zh": "據信載有金正恩的列車抵達北京。",
+        "accepted": [
+          [
+            "Train",
+            "believed",
+            "to",
+            "be",
+            "carrying",
+            "Kim",
+            "Jong",
+            "Un",
+            "arrives",
+            "in",
+            "Beijing"
+          ]
+        ],
+        "distractors": [
+          "a",
+          "an",
+          "the",
+          "for",
+          "with",
+          "on"
+        ],
+        "notes": [
+          {
+            "word": "believed to be carrying",
+            "text": "『believed to be carrying』是被動語態的結構，意為『被認為載有』，修飾前面的名詞 'Train'。",
+            "category": "其他"
+          },
+          {
+            "word": "arrives",
+            "text": "動詞 'arrive' 意為『抵達』，這裡用第三人稱單數現在式 'arrives'。",
+            "category": "時態"
+          },
+          {
+            "word": "in",
+            "text": "介係詞 'in' 用於表示地點，『in Beijing』意為『在北京』。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Evacuations ordered for parts of LA County as El Niño-fed storm brings potential for flooding, mudslides",
+      "url": "https://edition.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Evacuations ordered for parts of LA County as El Niño-fed storm brings potential for flooding, mudslides",
+        "sourceUrl": "https://edition.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
+        "zh": "洛杉磯縣部分地區發布疏散命令，因為受聖嬰現象影響的風暴帶來了洪水和泥石流的潛在風險。",
+        "accepted": [
+          [
+            "Evacuations",
+            "ordered",
+            "for",
+            "parts",
+            "of",
+            "LA",
+            "County",
+            "as",
+            "El",
+            "Niño-fed",
+            "storm",
+            "brings",
+            "potential",
+            "for",
+            "flooding",
+            "mudslides"
+          ]
+        ],
+        "distractors": [
+          "a",
+          "an",
+          "the",
+          "in",
+          "on",
+          "at"
+        ],
+        "notes": [
+          {
+            "word": "Evacuations ordered",
+            "text": "這是一個省略了助動詞的被動語態，完整應為『Evacuations were ordered』，表示『疏散命令被下達』。",
+            "category": "時態"
+          },
+          {
+            "word": "for",
+            "text": "介係詞 'for' 在這裡表示『針對、為了』，『for parts of LA County』意為『針對洛杉磯縣的部分地區』。",
+            "category": "介係詞"
+          },
+          {
+            "word": "as",
+            "text": "連詞 'as' 在這裡表示『因為、由於』，引導原因狀語從句。",
+            "category": "其他"
+          },
+          {
+            "word": "El Niño-fed",
+            "text": "『El Niño-fed』是一個複合形容詞，意為『受聖嬰現象滋養/加劇的』，修飾後面的名詞 'storm'。",
+            "category": "其他"
+          },
+          {
+            "word": "potential for",
+            "text": "『potential for...』意為『…的可能性、潛力』，後面接名詞或動名詞。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Officials warn LA storm will be ‘life-threatening’",
+      "url": "https://edition.cnn.com/2026/12/01/weather/video/officials-warn-la-storm-will-be-life-threatening-digvid-vrtc-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Officials warn LA storm will be ‘life-threatening’",
+        "sourceUrl": "https://edition.cnn.com/2026/12/01/weather/video/officials-warn-la-storm-will-be-life-threatening-digvid-vrtc-hnk",
+        "zh": "官員警告洛杉磯風暴將『危及生命』。",
+        "accepted": [
+          [
+            "Officials",
+            "warn",
+            "LA",
+            "storm",
+            "will",
+            "be",
+            "‘life-threatening’"
+          ]
+        ],
+        "distractors": [
+          "a",
+          "an",
+          "the",
+          "for",
+          "with",
+          "on"
+        ],
+        "notes": [
+          {
+            "word": "warn",
+            "text": "動詞 'warn' 意為『警告』，這裡用現在式。",
+            "category": "時態"
+          },
+          {
+            "word": "will be",
+            "text": "『will be』是未來式，表示將會發生。",
+            "category": "時態"
+          },
+          {
+            "word": "life-threatening",
+            "text": "複合形容詞 'life-threatening' 意為『危及生命的』。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Southern California prepares for severe flooding",
+      "url": "https://edition.cnn.com/2026/11/30/us/video/southern-california-prepares-severe-flooding-digvid",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Southern California prepares for severe flooding",
+        "sourceUrl": "https://edition.cnn.com/2026/11/30/us/video/southern-california-prepares-severe-flooding-digvid",
+        "zh": "南加州為嚴重洪水做準備。",
+        "accepted": [
+          [
+            "Southern",
+            "California",
+            "prepares",
+            "for",
+            "severe",
+            "flooding"
+          ]
+        ],
+        "distractors": [
+          "a",
+          "an",
+          "the",
+          "in",
+          "on",
+          "at"
+        ],
+        "notes": [
+          {
+            "word": "prepares",
+            "text": "動詞 'prepare' 意為『準備』，這裡用第三人稱單數現在式 'prepares'。",
+            "category": "時態"
+          },
+          {
+            "word": "for",
+            "text": "介係詞 'for' 在這裡表示『為了、針對』，『prepare for...』意為『為…做準備』。",
+            "category": "介係詞"
+          },
+          {
+            "word": "severe",
+            "text": "形容詞 'severe' 意為『嚴重的、劇烈的』，修飾名詞 'flooding'。",
+            "category": "其他"
+          },
+          {
+            "word": "flooding",
+            "text": "名詞 'flooding' 意為『洪水、水災』，是不可數名詞。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Suspected human remains found in man’s car after road rage incident, New Hampshire police say",
+      "url": "https://edition.cnn.com/2026/12/01/us/human-remains-road-rage-new-hampshire-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Suspected human remains found in man’s car after road rage incident, New Hampshire police say",
+        "sourceUrl": "https://edition.cnn.com/2026/12/01/us/human-remains-road-rage-new-hampshire-hnk",
+        "zh": "新罕布夏州警方表示，在一次路怒事件後，一名男子的車中發現了疑似人體遺骸。",
+        "accepted": [
+          [
+            "Suspected",
+            "human",
+            "remains",
+            "found",
+            "in",
+            "man’s",
+            "car",
+            "after",
+            "road",
+            "rage",
+            "incident",
+            "New",
+            "Hampshire",
+            "police",
+            "say"
+          ]
+        ],
+        "distractors": [
+          "a",
+          "an",
+          "the",
+          "for",
+          "with",
+          "on"
+        ],
+        "notes": [
+          {
+            "word": "Suspected human remains found",
+            "text": "這是一個省略了助動詞的被動語態，完整應為『Suspected human remains were found』，表示『疑似人體遺骸被發現』。",
+            "category": "時態"
+          },
+          {
+            "word": "remains",
+            "text": "名詞 'remains' 意為『遺骸、殘骸』，常用複數形式。",
+            "category": "單複數"
+          },
+          {
+            "word": "man’s",
+            "text": "這裡的 'man’s' 是所有格，表示『男子的』，修飾後面的名詞 'car'。",
+            "category": "其他"
+          },
+          {
+            "word": "after",
+            "text": "介係詞 'after' 表示『在…之後』，後面接名詞片語 'road rage incident'。",
+            "category": "介係詞"
+          },
+          {
+            "word": "road rage incident",
+            "text": "『road rage incident』意為『路怒事件』，指因駕駛行為引起的憤怒衝突。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Super Bowl champion and Baltimore Ravens great Haloti Ngata dead at 42",
+      "url": "https://edition.cnn.com/2026/11/30/sport/ravens-great-haloti-ngata-obit",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Super Bowl champion and Baltimore Ravens great Haloti Ngata dead at 42",
+        "sourceUrl": "https://edition.cnn.com/2026/11/30/sport/ravens-great-haloti-ngata-obit",
+        "zh": "超級碗冠軍、巴爾的摩烏鴉隊的偉大球員哈洛蒂·恩加塔在42歲時去世。",
+        "accepted": [
+          [
+            "Super",
+            "Bowl",
+            "champion",
+            "and",
+            "Baltimore",
+            "Ravens",
+            "great",
+            "Haloti",
+            "Ngata",
+            "dead",
+            "at",
+            "42"
+          ]
+        ],
+        "distractors": [
+          "a",
+          "an",
+          "the",
+          "for",
+          "with",
+          "on"
+        ],
+        "notes": [
+          {
+            "word": "champion",
+            "text": "名詞 'champion' 意為『冠軍』。",
+            "category": "其他"
+          },
+          {
+            "word": "great",
+            "text": "這裡的 'great' 作名詞用，意為『偉大的人物、傑出者』，指在某領域有卓越成就的人。",
+            "category": "其他"
+          },
+          {
+            "word": "dead",
+            "text": "形容詞 'dead' 意為『死亡的』，這裡用作表語，表示狀態。",
+            "category": "其他"
+          },
+          {
+            "word": "at",
+            "text": "介係詞 'at' 在這裡表示年齡，『at 42』意為『在42歲時』。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Inside the abandoned airport turned into an art fair",
+      "url": "https://edition.cnn.com/2026/11/30/travel/video/nomad-abu-dhabi-airport-architecture-art-fair-spc-digvid",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Inside the abandoned airport turned into an art fair",
+        "sourceUrl": "https://edition.cnn.com/2026/11/30/travel/video/nomad-abu-dhabi-airport-architecture-art-fair-spc-digvid",
+        "zh": "廢棄機場變身藝術博覽會的內部景象。",
+        "accepted": [
+          [
+            "Inside",
+            "the",
+            "abandoned",
+            "airport",
+            "turned",
+            "into",
+            "an",
+            "art",
+            "fair"
+          ]
+        ],
+        "distractors": [
+          "a",
+          "for",
+          "with",
+          "on",
+          "at",
+          "from"
+        ],
+        "notes": [
+          {
+            "word": "Inside",
+            "text": "介係詞 'Inside' 意為『在…內部』，這裡作標題，表示『內部景象』。",
+            "category": "介係詞"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞 'the' 用於特指這個『廢棄的機場』。",
+            "category": "冠詞"
+          },
+          {
+            "word": "abandoned",
+            "text": "形容詞 'abandoned' 意為『被遺棄的、廢棄的』，修飾名詞 'airport'。",
+            "category": "其他"
+          },
+          {
+            "word": "turned into",
+            "text": "『turn into』是一個片語動詞，意為『變成、轉變為』，這裡用過去分詞 'turned' 作後置定語，修飾 'airport'。",
+            "category": "其他"
+          },
+          {
             "word": "an",
-            "text": "不定冠詞 'an' 用於以元音音素開頭的單數可數名詞前，此處 'uncomfortable' 以元音音素開頭。",
+            "text": "不定冠詞 'an' 用於修飾以母音開頭的單數可數名詞 'art fair'。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Iran’s top security official issues stark warning to the US",
+      "url": "https://edition.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Iran’s top security official issues stark warning to the US",
+        "sourceUrl": "https://edition.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
+        "zh": "伊朗最高安全官員向美國發出嚴厲警告。",
+        "accepted": [
+          [
+            "Iran’s",
+            "top",
+            "security",
+            "official",
+            "issues",
+            "stark",
+            "warning",
+            "to",
+            "the",
+            "US"
+          ]
+        ],
+        "distractors": [
+          "a",
+          "an",
+          "for",
+          "with",
+          "on",
+          "at"
+        ],
+        "notes": [
+          {
+            "word": "Iran’s",
+            "text": "這裡的 'Iran’s' 是所有格，表示『伊朗的』，修飾後面的名詞片語 'top security official'。",
+            "category": "其他"
+          },
+          {
+            "word": "issues",
+            "text": "動詞 'issue' 意為『發布、發出』，這裡用第三人稱單數現在式 'issues'。",
+            "category": "時態"
+          },
+          {
+            "word": "stark",
+            "text": "形容詞 'stark' 意為『嚴峻的、嚴厲的』，修飾名詞 'warning'。",
+            "category": "其他"
+          },
+          {
+            "word": "warning to",
+            "text": "『warning to...』意為『向…發出警告』，介係詞 'to' 表示對象。",
+            "category": "介係詞"
+          },
+          {
+            "word": "the US",
+            "text": "『the US』是『the United States』的縮寫，通常前面需要加定冠詞 'the'。",
             "category": "冠詞"
           }
         ]
