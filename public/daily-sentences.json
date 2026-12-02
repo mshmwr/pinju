@@ -1,687 +1,634 @@
 {
-  "date": "2026-12-01",
-  "fetchedAt": "2026-12-01T09:19:27.225Z",
+  "date": "2026-12-02",
+  "fetchedAt": "2026-12-02T15:59:53.128Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "The Nvidia scandal is outpacing Trump’s efforts to control it",
-      "url": "https://edition.cnn.com/2026/12/01/politics/jensen-huang-republicans-congress",
+      "en": "How Nvidia’s top lawyer wielded sizable influence inside Trump’s Commerce Department",
+      "url": "https://edition.cnn.com/2026/12/02/politics/nvidia-lawyer-tim-teter-testimony-us-chip-policy",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "The Nvidia scandal is outpacing Trump’s efforts to control it",
-        "sourceUrl": "https://edition.cnn.com/2026/12/01/politics/jensen-huang-republicans-congress",
-        "zh": "輝達的醜聞發展速度超越了川普控制它的努力。",
+        "sourceEn": "How Nvidia’s top lawyer wielded sizable influence inside Trump’s Commerce Department",
+        "sourceUrl": "https://edition.cnn.com/2026/12/02/politics/nvidia-lawyer-tim-teter-testimony-us-chip-policy",
+        "zh": "輝達頂尖律師如何在川普商務部內部施展龐大影響力",
+        "accepted": [
+          [
+            "How",
+            "Nvidia’s",
+            "top",
+            "lawyer",
+            "wielded",
+            "sizable",
+            "influence",
+            "inside",
+            "Trump’s",
+            "Commerce",
+            "Department"
+          ]
+        ],
+        "distractors": [
+          "has",
+          "power",
+          "through",
+          "Cabinet",
+          "agency"
+        ],
+        "notes": [
+          {
+            "word": "wielded",
+            "text": "使用、行使，常用於權力或影響力",
+            "category": "時態"
+          },
+          {
+            "word": "Nvidia’s",
+            "text": "所有格形式，修飾後方的 top lawyer",
+            "category": "其他"
+          },
+          {
+            "word": "inside",
+            "text": "作為介係詞，表示在內部",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Jensen Huang makes surprise appearance at Nvidia’s biggest conference",
+      "url": "https://edition.cnn.com/2026/12/02/tech/jensen-huang-surprise-gtc-conference",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Jensen Huang makes surprise appearance at Nvidia’s biggest conference",
+        "sourceUrl": "https://edition.cnn.com/2026/12/02/tech/jensen-huang-surprise-gtc-conference",
+        "zh": "黃仁勳在輝達最大會議上驚喜現身",
+        "accepted": [
+          [
+            "Jensen",
+            "Huang",
+            "makes",
+            "surprise",
+            "appearance",
+            "at",
+            "Nvidia’s",
+            "biggest",
+            "conference"
+          ]
+        ],
+        "distractors": [
+          "made",
+          "suddenly",
+          "in",
+          "event",
+          "summit"
+        ],
+        "notes": [
+          {
+            "word": "makes",
+            "text": "使用現在式來增加標題的即時感與生動感",
+            "category": "時態"
+          },
+          {
+            "word": "at",
+            "text": "用於具體活動或地點前的介係詞",
+            "category": "介係詞"
+          },
+          {
+            "word": "biggest",
+            "text": "形容詞最高級，修飾 conference",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "‘Willful blindness’: Lawmakers criticize Jensen Huang’s answers on Nvidia scandal",
+      "url": "https://edition.cnn.com/2026/12/02/politics/video/lawmakers-criticize-jensen-huangs-answers-on-nvidia-scandal-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "‘Willful blindness’: Lawmakers criticize Jensen Huang’s answers on Nvidia scandal",
+        "sourceUrl": "https://edition.cnn.com/2026/12/02/politics/video/lawmakers-criticize-jensen-huangs-answers-on-nvidia-scandal-vrtc",
+        "zh": "「蓄意視而不見」：議員批評黃仁勳對輝達醜聞的回答",
+        "accepted": [
+          [
+            "‘",
+            "Willful",
+            "blindness",
+            "’",
+            ":",
+            "Lawmakers",
+            "criticize",
+            "Jensen",
+            "Huang’s",
+            "answers",
+            "on",
+            "Nvidia",
+            "scandal"
+          ]
+        ],
+        "distractors": [
+          "said",
+          "about",
+          "query",
+          "response",
+          "shame"
+        ],
+        "notes": [
+          {
+            "word": "blindness",
+            "text": "名詞，此處指視而不見的心態",
+            "category": "其他"
+          },
+          {
+            "word": "criticize",
+            "text": "動詞現在式，標題常用以表達現狀",
+            "category": "時態"
+          },
+          {
+            "word": "on",
+            "text": "關於、針對...的回答",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "White House official says Lutnick will reschedule congressional testimony after GOP chairman blasts him for withdrawing",
+      "url": "https://edition.cnn.com/2026/12/01/politics/howard-lutnick-congressional-testimony",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "White House official says Lutnick will reschedule congressional testimony after GOP chairman blasts him for withdrawing",
+        "sourceUrl": "https://edition.cnn.com/2026/12/01/politics/howard-lutnick-congressional-testimony",
+        "zh": "白宮官員表示，盧特尼克在共和黨主席抨擊他撤回後將重新安排國會證詞",
+        "accepted": [
+          [
+            "White",
+            "House",
+            "official",
+            "says",
+            "Lutnick",
+            "will",
+            "reschedule",
+            "congressional",
+            "testimony",
+            "after",
+            "GOP",
+            "chairman",
+            "blasts",
+            "him",
+            "for",
+            "withdrawing"
+          ]
+        ],
+        "distractors": [
+          "said",
+          "before",
+          "their",
+          "canceling",
+          "delay"
+        ],
+        "notes": [
+          {
+            "word": "will",
+            "text": "助動詞，表示未來將要發生的動作",
+            "category": "時態"
+          },
+          {
+            "word": "for",
+            "text": "表示原因的介係詞，因...而抨擊",
+            "category": "介係詞"
+          },
+          {
+            "word": "withdrawing",
+            "text": "動名詞，作為介係詞 for 的受詞",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "The Supreme Court calls the AR-15 one of the most popular guns in the US. It could make them easier to buy",
+      "url": "https://edition.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "The Supreme Court calls the AR-15 one of the most popular guns in the US. It could make them easier to buy",
+        "sourceUrl": "https://edition.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment",
+        "zh": "最高法院稱 AR-15 是美國最受歡迎的槍支之一。這可能會使它們更容易買到",
         "accepted": [
           [
             "The",
-            "Nvidia",
-            "scandal",
-            "is",
-            "outpacing",
-            "Trump’s",
-            "efforts",
-            "to",
-            "control",
-            "it"
-          ]
-        ],
-        "distractors": [
-          "a",
-          "an",
-          "for",
-          "with",
-          "from",
-          "on"
-        ],
-        "notes": [
-          {
-            "word": "outpacing",
-            "text": "動詞 'outpace' 意為『超越…的速度』或『比…進展快』，這裡用現在進行式 'is outpacing' 表示正在發生的動作。",
-            "category": "時態"
-          },
-          {
-            "word": "Trump’s",
-            "text": "這裡的 'Trump’s' 是所有格，表示『川普的』，修飾後面的名詞 'efforts'。",
-            "category": "其他"
-          },
-          {
-            "word": "to control",
-            "text": "'to control' 是不定詞片語，在這裡作目的狀語，表示『為了控制』。",
-            "category": "其他"
-          },
-          {
-            "word": "it",
-            "text": "代名詞 'it' 在這裡指代前面的『Nvidia scandal』（輝達醜聞）。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Top Democrat angrily claims Republican excluded key committee from Jensen Huang testimony",
-      "url": "https://edition.cnn.com/2026/11/30/politics/jensen-huang-nvidia-congress",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Top Democrat angrily claims Republican excluded key committee from Jensen Huang testimony",
-        "sourceUrl": "https://edition.cnn.com/2026/11/30/politics/jensen-huang-nvidia-congress",
-        "zh": "一位民主黨高層憤怒地聲稱，共和黨將一個關鍵委員會排除在黃仁勳的證詞之外。",
-        "accepted": [
-          [
-            "Top",
-            "Democrat",
-            "angrily",
-            "claims",
-            "Republican",
-            "excluded",
-            "key",
-            "committee",
-            "from",
-            "Jensen",
-            "Huang",
-            "testimony"
-          ]
-        ],
-        "distractors": [
-          "a",
-          "an",
-          "the",
-          "in",
-          "on",
-          "at"
-        ],
-        "notes": [
-          {
-            "word": "angrily",
-            "text": "副詞 'angrily' 修飾動詞 'claims'，表示『憤怒地聲稱』。",
-            "category": "其他"
-          },
-          {
-            "word": "excluded",
-            "text": "動詞 'exclude' 意為『排除、不包括』，這裡用過去式 'excluded'。",
-            "category": "時態"
-          },
-          {
-            "word": "from",
-            "text": "介係詞 'from' 在這裡表示『從…中排除』，構成 'exclude... from...' 的結構。",
-            "category": "介係詞"
-          },
-          {
-            "word": "testimony",
-            "text": "名詞 'testimony' 意為『證詞、證言』，在這裡指黃仁勳的證詞。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "GOP Senator shares what he plans to ask Jensen Huang during Capitol Hill testimony",
-      "url": "https://edition.cnn.com/2026/11/30/politics/video/gop-nvidia-ceo-jensen-huang-capitol-lead-jake-tapper",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "GOP Senator shares what he plans to ask Jensen Huang during Capitol Hill testimony",
-        "sourceUrl": "https://edition.cnn.com/2026/11/30/politics/video/gop-nvidia-ceo-jensen-huang-capitol-lead-jake-tapper",
-        "zh": "共和黨參議員分享了他計劃在國會山作證期間向黃仁勳提出的問題。",
-        "accepted": [
-          [
-            "GOP",
-            "Senator",
-            "shares",
-            "what",
-            "he",
-            "plans",
-            "to",
-            "ask",
-            "Jensen",
-            "Huang",
-            "during",
-            "Capitol",
-            "Hill",
-            "testimony"
-          ]
-        ],
-        "distractors": [
-          "a",
-          "an",
-          "the",
-          "for",
-          "with",
-          "on"
-        ],
-        "notes": [
-          {
-            "word": "shares",
-            "text": "動詞 'share' 意為『分享』，這裡用第三人稱單數現在式 'shares'。",
-            "category": "時態"
-          },
-          {
-            "word": "what",
-            "text": "關係代名詞 'what' 在這裡引導一個名詞子句，作 'shares' 的受詞，表示『他計劃問什麼』。",
-            "category": "其他"
-          },
-          {
-            "word": "plans to ask",
-            "text": "'plan to' 意為『計劃做某事』，後面接動詞原形 'ask'。",
-            "category": "其他"
-          },
-          {
-            "word": "during",
-            "text": "介係詞 'during' 表示『在…期間』，後面接名詞片語 'Capitol Hill testimony'。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Weeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters",
-      "url": "https://edition.cnn.com/2026/12/01/asia/weeks-after-hosting-trump-north-koreas-kim-gets-red-carpet-treatment-in-china-intl-hnk",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Weeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters",
-        "sourceUrl": "https://edition.cnn.com/2026/12/01/asia/weeks-after-hosting-trump-north-koreas-kim-gets-red-carpet-treatment-in-china-intl-hnk",
-        "zh": "在冷落川普數週後，北韓的金正恩在中國獲得了紅毯待遇。這就是為什麼這很重要。",
-        "accepted": [
-          [
-            "Weeks",
-            "after",
-            "ghosting",
-            "Trump",
-            "North",
-            "Korea’s",
-            "Kim",
-            "gets",
+            "Supreme",
+            "Court",
+            "calls",
             "the",
-            "red",
-            "carpet",
-            "treatment",
+            "AR-15",
+            "one",
+            "of",
+            "the",
+            "most",
+            "popular",
+            "guns",
             "in",
-            "China",
-            "Here’s",
-            "why",
-            "that",
-            "matters"
+            "the",
+            "US",
+            ".",
+            "It",
+            "could",
+            "make",
+            "them",
+            "easier",
+            "to",
+            "buy"
           ]
         ],
         "distractors": [
           "a",
           "an",
-          "for",
-          "with",
-          "on",
-          "at"
+          "can",
+          "buy",
+          "purchasing"
         ],
         "notes": [
           {
-            "word": "Weeks after",
-            "text": "『Weeks after...』表示『在…數週之後』，強調時間的間隔。",
-            "category": "其他"
-          },
-          {
-            "word": "ghosting",
-            "text": "動詞 'ghost' 在這裡作動名詞，意為『突然斷絕聯繫、冷落』，通常指在人際關係中突然消失。",
-            "category": "其他"
-          },
-          {
-            "word": "gets",
-            "text": "動詞 'get' 意為『獲得』，這裡用第三人稱單數現在式 'gets'。",
-            "category": "時態"
-          },
-          {
-            "word": "the red carpet treatment",
-            "text": "『the red carpet treatment』是一個慣用語，意為『紅毯待遇』，指受到隆重、熱情的接待。",
+            "word": "the",
+            "text": "定冠詞，用於獨一無二的機構或最高級前",
             "category": "冠詞"
           },
           {
-            "word": "Here’s why that matters",
-            "text": "『Here’s why...』是一個常用句型，表示『這就是為什麼…』，引導解釋原因。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Train believed to be carrying Kim Jong Un arrives in Beijing",
-      "url": "https://edition.cnn.com/2026/12/01/world/video/train-believed-to-be-carrying-kim-jong-un-arrives-in-beijing-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Train believed to be carrying Kim Jong Un arrives in Beijing",
-        "sourceUrl": "https://edition.cnn.com/2026/12/01/world/video/train-believed-to-be-carrying-kim-jong-un-arrives-in-beijing-vrtc",
-        "zh": "據信載有金正恩的列車抵達北京。",
-        "accepted": [
-          [
-            "Train",
-            "believed",
-            "to",
-            "be",
-            "carrying",
-            "Kim",
-            "Jong",
-            "Un",
-            "arrives",
-            "in",
-            "Beijing"
-          ]
-        ],
-        "distractors": [
-          "a",
-          "an",
-          "the",
-          "for",
-          "with",
-          "on"
-        ],
-        "notes": [
-          {
-            "word": "believed to be carrying",
-            "text": "『believed to be carrying』是被動語態的結構，意為『被認為載有』，修飾前面的名詞 'Train'。",
-            "category": "其他"
+            "word": "guns",
+            "text": "複數名詞，配合 one of 結構",
+            "category": "單複數"
           },
           {
-            "word": "arrives",
-            "text": "動詞 'arrive' 意為『抵達』，這裡用第三人稱單數現在式 'arrives'。",
+            "word": "could",
+            "text": "助動詞的過去式，表示可能性",
             "category": "時態"
           },
           {
             "word": "in",
-            "text": "介係詞 'in' 用於表示地點，『in Beijing』意為『在北京』。",
+            "text": "用於國家或地區前的介係詞",
             "category": "介係詞"
           }
         ]
       }
     },
     {
-      "en": "Evacuations ordered for parts of LA County as El Niño-fed storm brings potential for flooding, mudslides",
-      "url": "https://edition.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
+      "en": "Warren Buffett, legendary investor, dies at 96",
+      "url": "https://edition.cnn.com/2026/12/01/economy/warren-buffett-obituary",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Evacuations ordered for parts of LA County as El Niño-fed storm brings potential for flooding, mudslides",
-        "sourceUrl": "https://edition.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
-        "zh": "洛杉磯縣部分地區發布疏散命令，因為受聖嬰現象影響的風暴帶來了洪水和泥石流的潛在風險。",
+        "sourceEn": "Warren Buffett, legendary investor, dies at 96",
+        "sourceUrl": "https://edition.cnn.com/2026/12/01/economy/warren-buffett-obituary",
+        "zh": "傳奇投資人華倫·巴菲特辭世，享壽96歲",
         "accepted": [
           [
-            "Evacuations",
-            "ordered",
-            "for",
-            "parts",
-            "of",
-            "LA",
-            "County",
-            "as",
-            "El",
-            "Niño-fed",
-            "storm",
-            "brings",
-            "potential",
-            "for",
-            "flooding",
-            "mudslides"
-          ]
-        ],
-        "distractors": [
-          "a",
-          "an",
-          "the",
-          "in",
-          "on",
-          "at"
-        ],
-        "notes": [
-          {
-            "word": "Evacuations ordered",
-            "text": "這是一個省略了助動詞的被動語態，完整應為『Evacuations were ordered』，表示『疏散命令被下達』。",
-            "category": "時態"
-          },
-          {
-            "word": "for",
-            "text": "介係詞 'for' 在這裡表示『針對、為了』，『for parts of LA County』意為『針對洛杉磯縣的部分地區』。",
-            "category": "介係詞"
-          },
-          {
-            "word": "as",
-            "text": "連詞 'as' 在這裡表示『因為、由於』，引導原因狀語從句。",
-            "category": "其他"
-          },
-          {
-            "word": "El Niño-fed",
-            "text": "『El Niño-fed』是一個複合形容詞，意為『受聖嬰現象滋養/加劇的』，修飾後面的名詞 'storm'。",
-            "category": "其他"
-          },
-          {
-            "word": "potential for",
-            "text": "『potential for...』意為『…的可能性、潛力』，後面接名詞或動名詞。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Officials warn LA storm will be ‘life-threatening’",
-      "url": "https://edition.cnn.com/2026/12/01/weather/video/officials-warn-la-storm-will-be-life-threatening-digvid-vrtc-hnk",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Officials warn LA storm will be ‘life-threatening’",
-        "sourceUrl": "https://edition.cnn.com/2026/12/01/weather/video/officials-warn-la-storm-will-be-life-threatening-digvid-vrtc-hnk",
-        "zh": "官員警告洛杉磯風暴將『危及生命』。",
-        "accepted": [
-          [
-            "Officials",
-            "warn",
-            "LA",
-            "storm",
-            "will",
-            "be",
-            "‘life-threatening’"
-          ]
-        ],
-        "distractors": [
-          "a",
-          "an",
-          "the",
-          "for",
-          "with",
-          "on"
-        ],
-        "notes": [
-          {
-            "word": "warn",
-            "text": "動詞 'warn' 意為『警告』，這裡用現在式。",
-            "category": "時態"
-          },
-          {
-            "word": "will be",
-            "text": "『will be』是未來式，表示將會發生。",
-            "category": "時態"
-          },
-          {
-            "word": "life-threatening",
-            "text": "複合形容詞 'life-threatening' 意為『危及生命的』。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Southern California prepares for severe flooding",
-      "url": "https://edition.cnn.com/2026/11/30/us/video/southern-california-prepares-severe-flooding-digvid",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Southern California prepares for severe flooding",
-        "sourceUrl": "https://edition.cnn.com/2026/11/30/us/video/southern-california-prepares-severe-flooding-digvid",
-        "zh": "南加州為嚴重洪水做準備。",
-        "accepted": [
-          [
-            "Southern",
-            "California",
-            "prepares",
-            "for",
-            "severe",
-            "flooding"
-          ]
-        ],
-        "distractors": [
-          "a",
-          "an",
-          "the",
-          "in",
-          "on",
-          "at"
-        ],
-        "notes": [
-          {
-            "word": "prepares",
-            "text": "動詞 'prepare' 意為『準備』，這裡用第三人稱單數現在式 'prepares'。",
-            "category": "時態"
-          },
-          {
-            "word": "for",
-            "text": "介係詞 'for' 在這裡表示『為了、針對』，『prepare for...』意為『為…做準備』。",
-            "category": "介係詞"
-          },
-          {
-            "word": "severe",
-            "text": "形容詞 'severe' 意為『嚴重的、劇烈的』，修飾名詞 'flooding'。",
-            "category": "其他"
-          },
-          {
-            "word": "flooding",
-            "text": "名詞 'flooding' 意為『洪水、水災』，是不可數名詞。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Suspected human remains found in man’s car after road rage incident, New Hampshire police say",
-      "url": "https://edition.cnn.com/2026/12/01/us/human-remains-road-rage-new-hampshire-hnk",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Suspected human remains found in man’s car after road rage incident, New Hampshire police say",
-        "sourceUrl": "https://edition.cnn.com/2026/12/01/us/human-remains-road-rage-new-hampshire-hnk",
-        "zh": "新罕布夏州警方表示，在一次路怒事件後，一名男子的車中發現了疑似人體遺骸。",
-        "accepted": [
-          [
-            "Suspected",
-            "human",
-            "remains",
-            "found",
-            "in",
-            "man’s",
-            "car",
-            "after",
-            "road",
-            "rage",
-            "incident",
-            "New",
-            "Hampshire",
-            "police",
-            "say"
-          ]
-        ],
-        "distractors": [
-          "a",
-          "an",
-          "the",
-          "for",
-          "with",
-          "on"
-        ],
-        "notes": [
-          {
-            "word": "Suspected human remains found",
-            "text": "這是一個省略了助動詞的被動語態，完整應為『Suspected human remains were found』，表示『疑似人體遺骸被發現』。",
-            "category": "時態"
-          },
-          {
-            "word": "remains",
-            "text": "名詞 'remains' 意為『遺骸、殘骸』，常用複數形式。",
-            "category": "單複數"
-          },
-          {
-            "word": "man’s",
-            "text": "這裡的 'man’s' 是所有格，表示『男子的』，修飾後面的名詞 'car'。",
-            "category": "其他"
-          },
-          {
-            "word": "after",
-            "text": "介係詞 'after' 表示『在…之後』，後面接名詞片語 'road rage incident'。",
-            "category": "介係詞"
-          },
-          {
-            "word": "road rage incident",
-            "text": "『road rage incident』意為『路怒事件』，指因駕駛行為引起的憤怒衝突。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Super Bowl champion and Baltimore Ravens great Haloti Ngata dead at 42",
-      "url": "https://edition.cnn.com/2026/11/30/sport/ravens-great-haloti-ngata-obit",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Super Bowl champion and Baltimore Ravens great Haloti Ngata dead at 42",
-        "sourceUrl": "https://edition.cnn.com/2026/11/30/sport/ravens-great-haloti-ngata-obit",
-        "zh": "超級碗冠軍、巴爾的摩烏鴉隊的偉大球員哈洛蒂·恩加塔在42歲時去世。",
-        "accepted": [
-          [
-            "Super",
-            "Bowl",
-            "champion",
-            "and",
-            "Baltimore",
-            "Ravens",
-            "great",
-            "Haloti",
-            "Ngata",
-            "dead",
+            "Warren",
+            "Buffett",
+            ",",
+            "legendary",
+            "investor",
+            ",",
+            "dies",
             "at",
-            "42"
+            "96"
           ]
         ],
         "distractors": [
-          "a",
-          "an",
+          "died",
           "the",
-          "for",
-          "with",
-          "on"
+          "famous",
+          "in",
+          "aged"
         ],
         "notes": [
           {
-            "word": "champion",
-            "text": "名詞 'champion' 意為『冠軍』。",
-            "category": "其他"
-          },
-          {
-            "word": "great",
-            "text": "這裡的 'great' 作名詞用，意為『偉大的人物、傑出者』，指在某領域有卓越成就的人。",
-            "category": "其他"
-          },
-          {
-            "word": "dead",
-            "text": "形容詞 'dead' 意為『死亡的』，這裡用作表語，表示狀態。",
-            "category": "其他"
+            "word": "dies",
+            "text": "新聞標題常用現在式表示過去發生的重大新聞",
+            "category": "時態"
           },
           {
             "word": "at",
-            "text": "介係詞 'at' 在這裡表示年齡，『at 42』意為『在42歲時』。",
+            "text": "表示年齡時使用的介係詞",
             "category": "介係詞"
+          },
+          {
+            "word": ",",
+            "text": "同位語前後的逗號標點",
+            "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "Inside the abandoned airport turned into an art fair",
-      "url": "https://edition.cnn.com/2026/11/30/travel/video/nomad-abu-dhabi-airport-architecture-art-fair-spc-digvid",
+      "en": "‘Going quiet’: Read one of Warren Buffett’s final letters to shareholders",
+      "url": "https://edition.cnn.com/2026/12/01/business/warren-buffett-final-letters-to-shareholders",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Inside the abandoned airport turned into an art fair",
-        "sourceUrl": "https://edition.cnn.com/2026/11/30/travel/video/nomad-abu-dhabi-airport-architecture-art-fair-spc-digvid",
-        "zh": "廢棄機場變身藝術博覽會的內部景象。",
+        "sourceEn": "‘Going quiet’: Read one of Warren Buffett’s final letters to shareholders",
+        "sourceUrl": "https://edition.cnn.com/2026/12/01/business/warren-buffett-final-letters-to-shareholders",
+        "zh": "「趨於平靜」：閱讀華倫·巴菲特寫給股東的最後幾封信之一",
         "accepted": [
           [
-            "Inside",
-            "the",
-            "abandoned",
-            "airport",
-            "turned",
-            "into",
-            "an",
-            "art",
-            "fair"
+            "‘",
+            "Going",
+            "quiet",
+            "’",
+            ":",
+            "Read",
+            "one",
+            "of",
+            "Warren",
+            "Buffett",
+            "’",
+            "s",
+            "final",
+            "letters",
+            "to",
+            "shareholders"
           ]
         ],
         "distractors": [
-          "a",
-          "for",
+          "Reads",
+          "letter",
+          "from",
+          "silence",
+          "in"
+        ],
+        "notes": [
+          {
+            "word": "letters",
+            "text": "複數名詞，對應 one of 後面的複數名詞規則",
+            "category": "單複數"
+          },
+          {
+            "word": "to",
+            "text": "方向介係詞，致給...的信",
+            "category": "介係詞"
+          },
+          {
+            "word": "Read",
+            "text": "祈使句原形動詞開頭",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Buffett on how generational wealth impacts philanthropy",
+      "url": "https://edition.cnn.com/2026/12/01/business/video/warren-buffett-generational-wealth-philanthropy-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Buffett on how generational wealth impacts philanthropy",
+        "sourceUrl": "https://edition.cnn.com/2026/12/01/business/video/warren-buffett-generational-wealth-philanthropy-digvid-vrtc",
+        "zh": "巴菲特談世代財富如何影響慈善事業",
+        "accepted": [
+          [
+            "Buffett",
+            "on",
+            "how",
+            "generational",
+            "wealth",
+            "impacts",
+            "philanthropy"
+          ]
+        ],
+        "distractors": [
+          "impact",
+          "about",
+          "the",
+          "money",
+          "gives"
+        ],
+        "notes": [
+          {
+            "word": "on",
+            "text": "關於...的議題，常用於標題",
+            "category": "介係詞"
+          },
+          {
+            "word": "impacts",
+            "text": "動詞單數形，主語 wealth 為不可數名詞",
+            "category": "單複數"
+          },
+          {
+            "word": "wealth",
+            "text": "不可數名詞，表示財富",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Mark Cuban on Buffett’s life and legacy",
+      "url": "https://edition.cnn.com/2026/12/01/business/video/mark-cuban-warren-buffett-kaitlan-collins",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Mark Cuban on Buffett’s life and legacy",
+        "sourceUrl": "https://edition.cnn.com/2026/12/01/business/video/mark-cuban-warren-buffett-kaitlan-collins",
+        "zh": "馬克·庫班談巴菲特的人生與傳奇",
+        "accepted": [
+          [
+            "Mark",
+            "Cuban",
+            "on",
+            "Buffett",
+            "’s",
+            "life",
+            "and",
+            "legacy"
+          ]
+        ],
+        "distractors": [
+          "about",
+          "his",
+          "lives",
           "with",
-          "on",
-          "at",
           "from"
         ],
         "notes": [
           {
-            "word": "Inside",
-            "text": "介係詞 'Inside' 意為『在…內部』，這裡作標題，表示『內部景象』。",
+            "word": "life",
+            "text": "單數名詞，與 legacy 並列",
+            "category": "單複數"
+          },
+          {
+            "word": "on",
+            "text": "關於...主題的介係詞",
             "category": "介係詞"
           },
           {
-            "word": "the",
-            "text": "定冠詞 'the' 用於特指這個『廢棄的機場』。",
-            "category": "冠詞"
-          },
-          {
-            "word": "abandoned",
-            "text": "形容詞 'abandoned' 意為『被遺棄的、廢棄的』，修飾名詞 'airport'。",
+            "word": "and",
+            "text": "連接詞，連接 life 與 legacy",
             "category": "其他"
-          },
-          {
-            "word": "turned into",
-            "text": "『turn into』是一個片語動詞，意為『變成、轉變為』，這裡用過去分詞 'turned' 作後置定語，修飾 'airport'。",
-            "category": "其他"
-          },
-          {
-            "word": "an",
-            "text": "不定冠詞 'an' 用於修飾以母音開頭的單數可數名詞 'art fair'。",
-            "category": "冠詞"
           }
         ]
       }
     },
     {
-      "en": "Iran’s top security official issues stark warning to the US",
-      "url": "https://edition.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
+      "en": "Richard Quest on how Buffett stands apart from today’s tech billionaires",
+      "url": "https://edition.cnn.com/2026/12/01/business/video/warren-buffett-obit-legendary-investor-digvid",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Iran’s top security official issues stark warning to the US",
-        "sourceUrl": "https://edition.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
-        "zh": "伊朗最高安全官員向美國發出嚴厲警告。",
+        "sourceEn": "Richard Quest on how Buffett stands apart from today’s tech billionaires",
+        "sourceUrl": "https://edition.cnn.com/2026/12/01/business/video/warren-buffett-obit-legendary-investor-digvid",
+        "zh": "理查·奎斯特談巴菲特為何與當今科技億萬富翁截然不同",
         "accepted": [
           [
-            "Iran’s",
-            "top",
-            "security",
-            "official",
-            "issues",
-            "stark",
-            "warning",
-            "to",
-            "the",
-            "US"
+            "Richard",
+            "Quest",
+            "on",
+            "how",
+            "Buffett",
+            "stands",
+            "apart",
+            "from",
+            "today",
+            "’",
+            "s",
+            "tech",
+            "billionaires"
           ]
         ],
         "distractors": [
-          "a",
-          "an",
-          "for",
+          "stand",
+          "away",
           "with",
-          "on",
-          "at"
+          "billionaire",
+          "in"
         ],
         "notes": [
           {
-            "word": "Iran’s",
-            "text": "這裡的 'Iran’s' 是所有格，表示『伊朗的』，修飾後面的名詞片語 'top security official'。",
-            "category": "其他"
+            "word": "stands",
+            "text": "動詞單數形，配合第三人稱單數 Buffett",
+            "category": "單複數"
           },
           {
-            "word": "issues",
-            "text": "動詞 'issue' 意為『發布、發出』，這裡用第三人稱單數現在式 'issues'。",
-            "category": "時態"
-          },
-          {
-            "word": "stark",
-            "text": "形容詞 'stark' 意為『嚴峻的、嚴厲的』，修飾名詞 'warning'。",
-            "category": "其他"
-          },
-          {
-            "word": "warning to",
-            "text": "『warning to...』意為『向…發出警告』，介係詞 'to' 表示對象。",
+            "word": "from",
+            "text": "與 apart 連用，表示與...區別開來",
             "category": "介係詞"
           },
           {
-            "word": "the US",
-            "text": "『the US』是『the United States』的縮寫，通常前面需要加定冠詞 'the'。",
+            "word": "billionaires",
+            "text": "複數名詞，指多位億萬富翁",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "How to put some of Buffett’s best money and life advice to work for you",
+      "url": "https://edition.cnn.com/2025/12/22/business/warren-buffett-financial-advice",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "How to put some of Buffett’s best money and life advice to work for you",
+        "sourceUrl": "https://edition.cnn.com/2025/12/22/business/warren-buffett-financial-advice",
+        "zh": "如何將巴菲特部分最佳的金錢與生活建議應用於你的工作與生活",
+        "accepted": [
+          [
+            "How",
+            "to",
+            "put",
+            "some",
+            "of",
+            "Buffett",
+            "’s",
+            "best",
+            "money",
+            "and",
+            "life",
+            "advice",
+            "to",
+            "work",
+            "for",
+            "you"
+          ]
+        ],
+        "distractors": [
+          "putting",
+          "advices",
+          "in",
+          "your",
+          "with"
+        ],
+        "notes": [
+          {
+            "word": "advice",
+            "text": "不可數名詞，沒有複數形 advices",
+            "category": "單複數"
+          },
+          {
+            "word": "of",
+            "text": "所有格或部分用法介係詞",
+            "category": "介係詞"
+          },
+          {
+            "word": "for",
+            "text": "為了...，介係詞用法",
+            "category": "介係詞"
+          },
+          {
+            "word": "best",
+            "text": "最高級形容詞，修飾 money and life advice",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "New Jersey man kills 2 children and a police officer, then dies in gunfight, authorities say",
+      "url": "https://edition.cnn.com/2026/12/02/us/new-jersey-shooting-children-officer",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "New Jersey man kills 2 children and a police officer, then dies in gunfight, authorities say",
+        "sourceUrl": "https://edition.cnn.com/2026/12/02/us/new-jersey-shooting-children-officer",
+        "zh": "紐澤西男子殺害兩名兒童和一名警察後，在槍戰中身亡，當局表示",
+        "accepted": [
+          [
+            "New",
+            "Jersey",
+            "man",
+            "kills",
+            "2",
+            "children",
+            "and",
+            "a",
+            "police",
+            "officer",
+            ",",
+            "then",
+            "dies",
+            "in",
+            "gunfight",
+            ",",
+            "authorities",
+            "say"
+          ]
+        ],
+        "distractors": [
+          "killed",
+          "child",
+          "an",
+          "died",
+          "says"
+        ],
+        "notes": [
+          {
+            "word": "children",
+            "text": "child 的不規則複數形",
+            "category": "單複數"
+          },
+          {
+            "word": "a",
+            "text": "不定冠詞，修飾單數可數名詞 police officer",
             "category": "冠詞"
+          },
+          {
+            "word": "kills",
+            "text": "現在式動詞，標題常見的報導手法",
+            "category": "時態"
+          },
+          {
+            "word": "in",
+            "text": "介係詞，表示在槍戰之中",
+            "category": "介係詞"
           }
         ]
       }
