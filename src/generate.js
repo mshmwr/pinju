@@ -158,6 +158,7 @@ You will be given a numbered list of real English sentences, each taken from a n
 TASK, for EACH sentence independently:
 1. Translate it into natural Traditional Chinese — this becomes the puzzle prompt the learner reads. Translate exactly what that headline says; do not paraphrase, expand, or "fix" it into a different sentence.
 2. Break the sentence into individual word tokens for a tile-assembly puzzle, using the EXACT wording given — do not rewrite, complete, or rephrase it, even if it reads as a fragment or drops articles/verbs headline-style. Every token must be a word that appears in that sentence.
+3. If the sentence contains a comma, period, colon, semicolon, question mark, or exclamation mark, each one MUST also appear as its own separate token in accepted, in its correct position — never silently drop it. Example: "Storm hits coast, officials warn" tokenizes as ["Storm","hits","coast",",","officials","warn"], not ["Storm","hits","coast","officials","warn"].
 
 Output ONLY a JSON array (no markdown, no commentary) with exactly one object per input sentence, IN THE SAME ORDER as given:
 [{"zh":"Traditional Chinese translation","accepted":[["EnglishWord1","EnglishWord2",...]],"distractors":["WrongWord1"],"notes":[{"word":"EnglishWord","text":"Traditional Chinese grammar note","category":"時態"}]}, ...]
@@ -170,7 +171,8 @@ RULES:
 5. distractors = 3-6 plausible-but-wrong English words.
 6. notes = 3-5 grammar tips in Traditional Chinese.
 7. Every note's category is exactly one of: 時態, 冠詞, 介係詞, 單複數, 其他.
-8. Return ONLY the JSON array. Nothing else — no markdown fences, no per-item commentary.`;
+8. Punctuation (",", ".", ":", ";", "?", "!") in the source sentence must be preserved as its own token per rule 3 above — this is checked and entries that drop it are discarded.
+9. Return ONLY the JSON array. Nothing else — no markdown fences, no per-item commentary.`;
 
 // Output grows linearly with input count, unlike the ~1024-token single-
 // sentence budget above — 12 headlines' worth of zh/accepted/distractors/
@@ -203,6 +205,30 @@ async function runBatchModel(system, userText, apiKey) {
   return results;
 }
 
+// Sentence punctuation that must survive tokenization intact (checked by
+// count, not position — the model still picks where each mark lands).
+const PUNCT_MARKS = [",", ".", ":", ";", "?", "!"];
+
+function countChar(str, ch) {
+  return str.split(ch).length - 1;
+}
+
+// Gemini's own tokenization, despite SYSTEM_EN_BATCH rule 3, sometimes drops
+// a comma/period/etc. from `accepted` even though it's right there in the
+// source sentence (seen live: "...incident, New Hampshire police say" lost
+// its comma). Rather than trust the model's compliance, verify each mark's
+// count in the tiles matches its count in the source — catches silent drops
+// (and stray additions) so a broken tile set never ships instead of getting
+// dropped like any other malformed entry.
+// exported for tests/generate-punctuation.test.js
+export function punctuationMatches(sourceEn, acceptedTokens) {
+  return PUNCT_MARKS.every((mark) => {
+    const expected = countChar(sourceEn, mark);
+    const actual = acceptedTokens.filter((t) => t === mark).length;
+    return expected === actual;
+  });
+}
+
 // sentences: [{en, url}]. One Gemini call for the whole batch — returns only
 // the entries that parsed into a usable puzzle, each shaped like
 // generatePuzzleFromEnglish's return value plus the original {en, url}, so
@@ -229,6 +255,10 @@ export async function generatePuzzlesBatch(sentences, apiKey) {
       r.accepted[0].length === 0
     ) {
       console.error(`Skipping "${s.en}": batch result at index ${i} is missing or malformed`);
+      return;
+    }
+    if (!punctuationMatches(s.en, r.accepted[0])) {
+      console.error(`Skipping "${s.en}": tile set's punctuation doesn't match the source sentence`);
       return;
     }
     withPuzzles.push({
