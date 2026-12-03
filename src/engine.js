@@ -64,6 +64,12 @@ function bestVariant(puzzle, words) {
 /* ---- actions: all pure (state -> state) ---- */
 export function placeTile(g, tileId, pos = g.placedIds.length) {
   if (g.status === "correct" || g.placedIds.includes(tileId)) return g;
+  // the rack only ever renders as many slots as there are correct tiles
+  // (App.jsx sizes it off puzzle.accepted[0].length) — placing a tile past
+  // that capacity (e.g. tapping every distractor too) would leave it with
+  // no slot to render in, vanishing instead of just staying in the pool.
+  const slots = g.tiles.filter((t) => !t.trap).length;
+  if (g.placedIds.length >= slots) return g;
   const placedIds = [...g.placedIds];
   placedIds.splice(Math.max(0, Math.min(pos, placedIds.length)), 0, tileId);
   return { ...g, placedIds, wrongIdx: [] };

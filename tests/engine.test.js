@@ -59,6 +59,20 @@ function placeWords(g, words) {
   eq("remove: rack shrinks", g.placedIds.length, 1);
 })();
 
+/* ---- rack capacity: a tile placed past the correct-tile count must stay
+   in the pool (visible), not vanish — regression for 2026-12-03's report
+   that tapping tiles once the rack is "full" makes them disappear ---- */
+(() => {
+  let g = E.newGame(P1);
+  g = placeWords(g, ["I", "drink", "coffee", "every", "morning"]); // all 5 correct tiles
+  eq("rack full: 5 placed", g.placedIds.length, 5);
+  const trapId = poolId(g, "drinks"); // a distractor, still in the pool
+  const g2 = E.placeTile(g, trapId);
+  eq("rack full: placing another tile is a no-op", g2.placedIds.length, 5);
+  ok("rack full: tile stays in the pool, doesn't vanish", E.poolTiles(g2).some((t) => t.id === trapId));
+  eq("rack full: invariant pool + placed == all still holds", E.poolTiles(g2).length + g2.placedIds.length, 9);
+})();
+
 /* ---- empty check is a no-op ---- */
 (() => {
   let g = E.newGame(P1);
