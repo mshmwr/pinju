@@ -99,9 +99,15 @@ function extractCandidates(html) {
     // also pulls in a sibling .container__description ("dek") div, with no
     // sentence-ending punctuation between the two, producing a run-on that
     // reads as one garbled sentence. Fall back to the whole anchor's text
-    // only if this card variant doesn't use that span.
-    const headlineEl = $(el).find(".container__headline-text").first();
-    const rawText = headlineEl.length ? headlineEl.text() : $(el).text();
+    // only if this card variant doesn't use that span — but strip known
+    // chrome first: a video/vertical-video card has no headline span at
+    // all, and its whole-anchor text otherwise drags in the label/duration
+    // badge ("Video 2:17") and a photo/video credit figcaption (reliably
+    // just "CNN") glued onto the end, e.g. "...Strait of Hormuz CNN".
+    const clean = $(el).clone();
+    clean.find(".card__label-container, [class*='__credit']").remove();
+    const headlineEl = clean.find(".container__headline-text").first();
+    const rawText = headlineEl.length ? headlineEl.text() : clean.text();
     const text = normalizeText(rawText).replace(TRAILING_JUNK_RE, "");
     if (!isSentenceLike(text)) return;
     if (seenText.has(text.toLowerCase())) return;
