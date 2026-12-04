@@ -103,6 +103,23 @@ function extractCandidates(html) {
     const headlineEl = $(el).find(".container__headline-text").first();
     const rawText = headlineEl.length ? headlineEl.text() : $(el).text();
     const text = normalizeText(rawText).replace(TRAILING_JUNK_RE, "");
+
+    // THROWAWAY DIAGNOSTIC — dump raw markup for any card whose extracted
+    // headline ends with a bare "CNN" byline/brand tag, to see exactly
+    // where in the DOM it sits (nested inside the headline span itself, or
+    // a sibling our current selector still pulls in somehow).
+    if (/\bCNN$/.test(text)) {
+      console.log("\n=== TRAILING-CNN CARD ===");
+      console.log("path:", path);
+      console.log("text:", text);
+      console.log("headlineEl found:", headlineEl.length > 0);
+      console.log("--- headlineEl outer HTML (first 2000 chars) ---");
+      console.log(headlineEl.length ? $.html(headlineEl) : "(none — used whole-anchor fallback)");
+      console.log("--- full anchor outer HTML (first 3000 chars) ---");
+      console.log($.html(el).slice(0, 3000));
+      console.log("--- end ===\n");
+    }
+
     if (!isSentenceLike(text)) return;
     if (seenText.has(text.toLowerCase())) return;
 
@@ -130,6 +147,11 @@ async function main() {
 
   const html = await fetchHomepage();
   const candidates = extractCandidates(html);
+
+  // THROWAWAY DIAGNOSTIC — abort before Gemini/commit, this run is only to
+  // capture the console.log dumps above.
+  console.log(`\nTotal candidates after filtering: ${candidates.length}`);
+  throw new Error("DEBUG trailing-CNN diagnostic run — intentionally aborting before Gemini/commit.");
 
   if (candidates.length < 3) {
     throw new Error(
