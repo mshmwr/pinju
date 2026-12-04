@@ -20,10 +20,11 @@ Output:
 RULES:
 1. accepted = ENGLISH word tokens. NOT Chinese.
 2. All accepted variants = permutations of the SAME English token set.
-3. distractors = 3-6 plausible-but-wrong English words.
-4. notes = 3-5 grammar tips in Traditional Chinese.
-5. Every note's category is exactly one of: 時態, 冠詞, 介係詞, 單複數, 其他.
-6. Return ONLY the JSON. Nothing else.`;
+3. A possessive ('s) or contraction (don't, it's, won't) is ONE token, never split — "world's" is one tile "world's", not three tiles "world"+"'"+"s".
+4. distractors = 3-6 tiles that test a SPECIFIC grammar trap in this sentence (wrong verb form/tense, wrong number, wrong article, wrong preposition, confusable near-synonym) — not arbitrary unrelated filler words. Example: for "I drink coffee every morning", "drinks" (wrong number agreement) and "a" (coffee is uncountable) are good traps; a random unrelated word like "window" is not.
+5. notes = 3-5 grammar tips in Traditional Chinese.
+6. Every note's category is exactly one of: 時態, 冠詞, 介係詞, 單複數, 其他.
+7. Return ONLY the JSON. Nothing else.`;
 
 // Source sentence is real English (a news headline) rather than the user's
 // own Chinese — so the model must produce the Chinese prompt too. Unlike
@@ -159,6 +160,7 @@ TASK, for EACH sentence independently:
 1. Translate it into natural Traditional Chinese — this becomes the puzzle prompt the learner reads. Translate exactly what that headline says; do not paraphrase, expand, or "fix" it into a different sentence.
 2. Break the sentence into individual word tokens for a tile-assembly puzzle, using the EXACT wording given — do not rewrite, complete, or rephrase it, even if it reads as a fragment or drops articles/verbs headline-style. Every token must be a word that appears in that sentence.
 3. If the sentence contains a comma, period, colon, semicolon, question mark, or exclamation mark, each one MUST also appear as its own separate token in accepted, in its correct position — never silently drop it. Example: "Storm hits coast, officials warn" tokenizes as ["Storm","hits","coast",",","officials","warn"], not ["Storm","hits","coast","officials","warn"].
+4. A possessive ('s) or contraction (don't, it's, won't) is ONE token, never split apart — "World's" tokenizes as one tile "World's", not three tiles "World"+"'"+"s". This is different from an actual quotation mark, which IS its own token: in "'Do not ignore this': World's biggest tech firms urge...", the two quote marks around the quoted phrase are separate tokens, but the possessive 's in "World's" stays attached.
 
 Output ONLY a JSON array (no markdown, no commentary) with exactly one object per input sentence, IN THE SAME ORDER as given:
 [{"zh":"Traditional Chinese translation","accepted":[["EnglishWord1","EnglishWord2",...]],"distractors":["WrongWord1"],"notes":[{"word":"EnglishWord","text":"Traditional Chinese grammar note","category":"時態"}]}, ...]
@@ -168,11 +170,12 @@ RULES:
 2. zh = Traditional Chinese only, and must translate that ORIGINAL headline, not a rewritten version of it.
 3. accepted = ENGLISH word tokens, unchanged from that sentence. NOT Chinese, NOT rewritten wording.
 4. All accepted variants (if more than one) = permutations of the SAME English token set.
-5. distractors = 3-6 plausible-but-wrong English words.
+5. distractors = 3-6 tiles that test a SPECIFIC grammar trap in that sentence (wrong verb form/tense, wrong number, wrong article, wrong preposition, confusable near-synonym) — not arbitrary unrelated filler words.
 6. notes = 3-5 grammar tips in Traditional Chinese.
 7. Every note's category is exactly one of: 時態, 冠詞, 介係詞, 單複數, 其他.
 8. Punctuation (",", ".", ":", ";", "?", "!") in the source sentence must be preserved as its own token per rule 3 above — this is checked and entries that drop it are discarded.
-9. Return ONLY the JSON array. Nothing else — no markdown fences, no per-item commentary.`;
+9. A split possessive/contraction (a lone "'" token next to a bare suffix like "s"/"d"/"t"/"ll"/"re"/"ve") per rule 4 above is also checked, and entries with one are discarded.
+10. Return ONLY the JSON array. Nothing else — no markdown fences, no per-item commentary.`;
 
 // Output grows linearly with input count, unlike the ~1024-token single-
 // sentence budget above — 12 headlines' worth of zh/accepted/distractors/
@@ -229,6 +232,26 @@ export function punctuationMatches(sourceEn, acceptedTokens) {
   });
 }
 
+const APOSTROPHE_RE = /^['’‘]$/;
+const CONTRACTION_SUFFIXES = new Set(["s", "d", "t", "m", "ll", "re", "ve"]);
+
+// Gemini's own tokenization, despite SYSTEM_EN_BATCH rule 4, sometimes splits
+// a possessive/contraction apart from its word into 3 tokens ("World" + "’"
+// + "s") even though other instances correctly keep it as one tile
+// ("man's"). A lone apostrophe immediately followed by a bare contraction
+// suffix is never a legitimate token under our scheme — a real quotation
+// mark is never glued straight onto a suffix letter like that — so this is
+// a safe, false-positive-free signal to reject the entry on.
+// exported for tests/generate-punctuation.test.js
+export function hasSplitContraction(acceptedTokens) {
+  return acceptedTokens.some(
+    (tok, i) =>
+      APOSTROPHE_RE.test(tok) &&
+      i + 1 < acceptedTokens.length &&
+      CONTRACTION_SUFFIXES.has(acceptedTokens[i + 1].toLowerCase())
+  );
+}
+
 // sentences: [{en, url}]. One Gemini call for the whole batch — returns only
 // the entries that parsed into a usable puzzle, each shaped like
 // generatePuzzleFromEnglish's return value plus the original {en, url}, so
@@ -259,6 +282,10 @@ export async function generatePuzzlesBatch(sentences, apiKey) {
     }
     if (!punctuationMatches(s.en, r.accepted[0])) {
       console.error(`Skipping "${s.en}": tile set's punctuation doesn't match the source sentence`);
+      return;
+    }
+    if (hasSplitContraction(r.accepted[0])) {
+      console.error(`Skipping "${s.en}": tile set split a possessive/contraction apart from its word`);
       return;
     }
     withPuzzles.push({
