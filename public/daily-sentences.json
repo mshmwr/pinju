@@ -1,605 +1,360 @@
 {
-  "date": "2026-12-03",
-  "fetchedAt": "2026-12-03T20:29:27.223Z",
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-05T02:21:47.706Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "Huang details his affairs, gets a rare bipartisan pile-on and other takeaways from high-stakes hearing",
-      "url": "https://edition.cnn.com/2026/12/03/politics/jensen-huang-hearing-takeaways",
+      "en": "Nvidia delays filing key financial report as it investigates CEO",
+      "url": "https://edition.cnn.com/2026/12/04/tech/nvidia-investigates-jensen-huang-delays-report",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Huang details his affairs, gets a rare bipartisan pile-on and other takeaways from high-stakes hearing",
-        "sourceUrl": "https://edition.cnn.com/2026/12/03/politics/jensen-huang-hearing-takeaways",
-        "zh": "黃詳細說明他的事務，遭到罕見的跨黨派圍攻以及高風險聽證會的其他要點",
+        "sourceEn": "Nvidia delays filing key financial report as it investigates CEO",
+        "sourceUrl": "https://edition.cnn.com/2026/12/04/tech/nvidia-investigates-jensen-huang-delays-report",
+        "zh": "輝達在調查執行長之際延後提交關鍵財務報告",
         "accepted": [
           [
-            "Huang",
-            "details",
-            "his",
-            "affairs",
-            ",",
-            "gets",
-            "a",
-            "rare",
-            "bipartisan",
-            "pile-on",
-            "and",
-            "other",
-            "takeaways",
-            "from",
-            "high-stakes",
-            "hearing"
+            "Nvidia",
+            "delays",
+            "filing",
+            "key",
+            "financial",
+            "report",
+            "as",
+            "it",
+            "investigates",
+            "CEO"
           ]
         ],
         "distractors": [
-          "has",
-          "the",
-          "in",
-          "were",
-          "about"
+          "delayed",
+          "file",
+          "a",
+          "investigate",
+          "the"
         ],
         "notes": [
           {
-            "word": "details",
-            "text": "第三人稱單數現在式動詞，用於報導新聞標題中常用簡單現在式。",
+            "word": "delays",
+            "text": "新聞標題常用現在式表示最近發生的事件，此處主語 Nvidia 為第三人稱單數，動詞需加 s。",
             "category": "時態"
           },
           {
-            "word": "a",
-            "text": "不定冠詞，用在子音發音開頭的名詞前。",
+            "word": "filing",
+            "text": "delay 後方接動名詞 (gerund) 作為受詞，表示「延後做某事」。",
+            "category": "其他"
+          },
+          {
+            "word": "CEO",
+            "text": "縮寫名詞作受詞時，前面不一定需要冠詞，此處指該公司的執行長。",
             "category": "冠詞"
-          },
-          {
-            "word": "bipartisan",
-            "text": "形容詞，意指「跨黨派的」。",
-            "category": "其他"
-          },
-          {
-            "word": "from",
-            "text": "介係詞，表示來源或起因。",
-            "category": "介係詞"
           }
         ]
       }
     },
     {
-      "en": "‘I think you sold out your country’",
-      "url": "https://edition.cnn.com/2026/12/03/politics/video/gallego-to-huang-i-think-you-sold-out-your-country",
+      "en": "Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say",
+      "url": "https://edition.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "‘I think you sold out your country’",
-        "sourceUrl": "https://edition.cnn.com/2026/12/03/politics/video/gallego-to-huang-i-think-you-sold-out-your-country",
-        "zh": "「我認為你出賣了你的國家」",
+        "sourceEn": "Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say",
+        "sourceUrl": "https://edition.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
+        "zh": "美軍戰機在荷莫茲海峽附近墜毀後飛行員獲救，消息人士說",
         "accepted": [
           [
-            "‘",
-            "I",
-            "think",
-            "you",
-            "sold",
-            "out",
-            "your",
-            "country",
-            "’"
-          ]
-        ],
-        "distractors": [
-          "he",
-          "sell",
-          "our",
-          "will",
-          "a"
-        ],
-        "notes": [
-          {
-            "word": "sold",
-            "text": "動詞 sell 的過去式，構成「出賣」的片語動詞 sell out。",
-            "category": "時態"
-          },
-          {
-            "word": "your",
-            "text": "所有格形容詞，修飾 country。",
-            "category": "其他"
-          },
-          {
-            "word": "I",
-            "text": "第一人稱主格代名詞。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption",
-      "url": "https://edition.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption",
-        "sourceUrl": "https://edition.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl",
-        "zh": "「不要忽略這點」：全球最大的科技、人工智慧公司敦促採用先進加密技術",
-        "accepted": [
-          [
-            "‘",
-            "Do",
-            "not",
-            "ignore",
-            "this",
-            "’",
-            ":",
-            "World",
-            "’",
-            "s",
-            "biggest",
-            "tech",
-            ",",
-            "AI",
-            "firms",
-            "urge",
-            "adoption",
-            "of",
-            "advanced",
-            "encryption"
-          ]
-        ],
-        "distractors": [
-          "does",
-          "an",
-          "in",
-          "was",
-          "are"
-        ],
-        "notes": [
-          {
-            "word": "Do",
-            "text": "助動詞，用於構成否定祈使句。",
-            "category": "時態"
-          },
-          {
-            "word": "biggest",
-            "text": "形容詞最高級，修飾 tech 與 AI firms。",
-            "category": "其他"
-          },
-          {
-            "word": "firms",
-            "text": "複數名詞，意指「公司、商號」。",
-            "category": "單複數"
-          },
-          {
-            "word": "of",
-            "text": "介係詞，表示所屬或關聯。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "CNN's Frederik Pleitgen and team come close to seized vessel on Strait of Hormuz CNN",
-      "url": "https://edition.cnn.com/2026/12/02/middleeast/iran-war-strait-of-hormuz-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "CNN's Frederik Pleitgen and team come close to seized vessel on Strait of Hormuz CNN",
-        "sourceUrl": "https://edition.cnn.com/2026/12/02/middleeast/iran-war-strait-of-hormuz-intl",
-        "zh": "CNN 的佛雷德里克·普萊特根與團隊走近荷姆茲海峽上一艘被扣押的船隻 CNN",
-        "accepted": [
-          [
-            "CNN",
-            "'",
-            "s",
-            "Frederik",
-            "Pleitgen",
-            "and",
-            "team",
-            "come",
-            "close",
-            "to",
-            "seized",
-            "vessel",
-            "on",
+            "Pilot",
+            "rescued",
+            "after",
+            "US",
+            "fighter",
+            "jet",
+            "went",
+            "down",
+            "near",
             "Strait",
             "of",
             "Hormuz",
-            "CNN"
+            ",",
+            "sources",
+            "say"
           ]
         ],
         "distractors": [
-          "comes",
-          "in",
-          "the",
-          "was",
-          "at"
+          "rescues",
+          "go",
+          "at",
+          "saying",
+          "an"
         ],
         "notes": [
           {
-            "word": "'s",
-            "text": "所有格代名詞或字尾，用於表示屬格。",
-            "category": "其他"
-          },
-          {
-            "word": "come",
-            "text": "複數主語（Frederik Pleitgen and team）搭配的原形動詞。",
+            "word": "rescued",
+            "text": "此處為被動語態的簡化形式，省略了主詞與 be 動詞（即 Pilot [is] rescued）。",
             "category": "時態"
           },
           {
-            "word": "to",
-            "text": "介係詞，表示方向或接近。",
+            "word": "went",
+            "text": "go down 為慣用語，意指飛機或船隻「墜毀」或「下沉」，過去式為 went。",
+            "category": "時態"
+          },
+          {
+            "word": "near",
+            "text": "表示位置的介係詞，用來連接海峽名稱。",
             "category": "介係詞"
           },
           {
-            "word": "seized",
-            "text": "過去分詞作形容詞用，修飾 vessel。",
-            "category": "其他"
+            "word": "sources",
+            "text": "複數名詞，新聞報導中常用作「消息來源指出」的主詞。",
+            "category": "單複數"
           }
         ]
       }
     },
     {
-      "en": "Inside Iran’s front line in the battle for the Strait of Hormuz",
-      "url": "https://edition.cnn.com/2026/12/02/world/video/iran-front-line-strait-hormuz-pleitgen-pkg-latam-intl",
+      "en": "How a US strike on a school came to define a small Iranian city",
+      "url": "https://edition.cnn.com/2026/12/04/middleeast/iran-school-strike-us-investigation-intl",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Inside Iran’s front line in the battle for the Strait of Hormuz",
-        "sourceUrl": "https://edition.cnn.com/2026/12/02/world/video/iran-front-line-strait-hormuz-pleitgen-pkg-latam-intl",
-        "zh": "深入伊朗爭奪荷姆茲海峽之戰的最前線",
+        "sourceEn": "How a US strike on a school came to define a small Iranian city",
+        "sourceUrl": "https://edition.cnn.com/2026/12/04/middleeast/iran-school-strike-us-investigation-intl",
+        "zh": "美軍對學校的襲擊如何定義了一個小型伊朗城市",
+        "accepted": [
+          [
+            "How",
+            "a",
+            "US",
+            "strike",
+            "on",
+            "a",
+            "school",
+            "came",
+            "to",
+            "define",
+            "a",
+            "small",
+            "Iranian",
+            "city"
+          ]
+        ],
+        "distractors": [
+          "an",
+          "comes",
+          "defined",
+          "at",
+          "citys"
+        ],
+        "notes": [
+          {
+            "word": "came",
+            "text": "come to do sth 表示「逐漸演變為……」，此處用過去式 came。",
+            "category": "時態"
+          },
+          {
+            "word": "on",
+            "text": "strike 後方常接介係詞 on，表示對某處或某目標的打擊。",
+            "category": "介係詞"
+          },
+          {
+            "word": "a",
+            "text": "不定冠詞用在以子音音素開頭的名詞前，如 school、small。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Inside the Iranian school turned into a memorial after deadly missile strike",
+      "url": "https://edition.cnn.com/2026/12/03/world/video/minab-elementary-school-iran-attack-victims-pleitgen-pkg-latam-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Inside the Iranian school turned into a memorial after deadly missile strike",
+        "sourceUrl": "https://edition.cnn.com/2026/12/03/world/video/minab-elementary-school-iran-attack-victims-pleitgen-pkg-latam-intl",
+        "zh": "走進致命導彈襲擊後變成紀念館的伊朗學校",
         "accepted": [
           [
             "Inside",
-            "Iran",
-            "’",
-            "s",
-            "front",
-            "line",
-            "in",
             "the",
-            "battle",
-            "for",
-            "the",
-            "Strait",
-            "of",
-            "Hormuz"
-          ]
-        ],
-        "distractors": [
-          "on",
-          "a",
-          "at",
-          "from",
-          "is"
-        ],
-        "notes": [
-          {
-            "word": "Iran",
-            "text": "專有名詞，後接所有格符號表示伊朗的。",
-            "category": "其他"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，表示在……之中。",
-            "category": "介係詞"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，用於特定的戰役與海峽名稱前。",
-            "category": "冠詞"
-          },
-          {
-            "word": "for",
-            "text": "介係詞，表示目的或為了……。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Jared Kushner sues Simon & Schuster and journalist over book alleging foreign bribery",
-      "url": "https://edition.cnn.com/2026/12/03/media/jared-kushner-simon-and-schuster-matthew-cole-lawsuit",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Jared Kushner sues Simon & Schuster and journalist over book alleging foreign bribery",
-        "sourceUrl": "https://edition.cnn.com/2026/12/03/media/jared-kushner-simon-and-schuster-matthew-cole-lawsuit",
-        "zh": "傑瑞德·庫許納控告賽門舒斯特與一名記者，因其出版指控外國行賄的書籍",
-        "accepted": [
-          [
-            "Jared",
-            "Kushner",
-            "sues",
-            "Simon",
-            "&",
-            "Schuster",
-            "and",
-            "journalist",
-            "over",
-            "book",
-            "alleges",
-            "foreign",
-            "bribery"
-          ]
-        ],
-        "distractors": [
-          "sue",
-          "the",
-          "in",
-          "was",
-          "an"
-        ],
-        "notes": [
-          {
-            "word": "sues",
-            "text": "第三人稱單數現在式動詞，表示控告。",
-            "category": "時態"
-          },
-          {
-            "word": "over",
-            "text": "介係詞，此處意指「針對、因為」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "alleges",
-            "text": "第三人稱單數現在式動詞，指「指控、宣稱」。",
-            "category": "時態"
-          },
-          {
-            "word": "foreign",
-            "text": "形容詞，意指「外國的」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Former NASA contractor pleads guilty to stealing wheel from moon rover",
-      "url": "https://edition.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Former NASA contractor pleads guilty to stealing wheel from moon rover",
-        "sourceUrl": "https://edition.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa",
-        "zh": "前 NASA 承包商承認偷竊月球車輪胎罪行",
-        "accepted": [
-          [
-            "Former",
-            "NASA",
-            "contractor",
-            "pleads",
-            "guilty",
-            "to",
-            "stealing",
-            "wheel",
-            "from",
-            "moon",
-            "rover"
-          ]
-        ],
-        "distractors": [
-          "plead",
-          "the",
-          "an",
-          "in",
-          "steal"
-        ],
-        "notes": [
-          {
-            "word": "pleads",
-            "text": "第三人稱單數現在式動詞，plead guilty 意指「認罪」。",
-            "category": "時態"
-          },
-          {
-            "word": "to",
-            "text": "介係詞，後面接動名詞 stealing。",
-            "category": "介係詞"
-          },
-          {
-            "word": "stealing",
-            "text": "動名詞，作為介係詞 to 的受詞。",
-            "category": "其他"
-          },
-          {
-            "word": "rover",
-            "text": "單數名詞，意指「探測車」。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "When the robots come, Hunter Schafer will be in this coat",
-      "url": "https://edition.cnn.com/2026/12/03/style/hunter-schafer-blade-runner-fur-coat-lotw",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "When the robots come, Hunter Schafer will be in this coat",
-        "sourceUrl": "https://edition.cnn.com/2026/12/03/style/hunter-schafer-blade-runner-fur-coat-lotw",
-        "zh": "當機器人來臨時，杭特·薛佛將會穿這件外套",
-        "accepted": [
-          [
-            "When",
-            "the",
-            "robots",
-            "come",
-            ",",
-            "Hunter",
-            "Schafer",
-            "will",
-            "be",
-            "in",
-            "this",
-            "coat"
-          ]
-        ],
-        "distractors": [
-          "comes",
-          "a",
-          "on",
-          "was",
-          "at"
-        ],
-        "notes": [
-          {
-            "word": "robots",
-            "text": "複數名詞，指機器人們。",
-            "category": "單複數"
-          },
-          {
-            "word": "will",
-            "text": "助動詞，用於表達未來的事態。",
-            "category": "時態"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，表示「穿著」某樣衣物。",
-            "category": "介係詞"
-          },
-          {
-            "word": "this",
-            "text": "指示代名詞或形容詞，指「這件」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "The time El Niño led to human sacrifice",
-      "url": "https://edition.cnn.com/2026/12/03/weather/human-sacrifice-el-nino-climate-peru",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "The time El Niño led to human sacrifice",
-        "sourceUrl": "https://edition.cnn.com/2026/12/03/weather/human-sacrifice-el-nino-climate-peru",
-        "zh": "聖嬰現象導致人祭的那段時間",
-        "accepted": [
-          [
-            "The",
-            "time",
-            "El",
-            "Niño",
-            "led",
-            "to",
-            "human",
-            "sacrifice"
-          ]
-        ],
-        "distractors": [
-          "lead",
-          "in",
-          "a",
-          "was",
-          "on"
-        ],
-        "notes": [
-          {
-            "word": "led",
-            "text": "動詞 lead 的過去式，lead to 意指「導致」。",
-            "category": "時態"
-          },
-          {
-            "word": "to",
-            "text": "介係詞，連接至受詞 human sacrifice。",
-            "category": "介係詞"
-          },
-          {
-            "word": "human",
-            "text": "形容詞或名詞，此處修飾 sacrifice（人祭）。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Spotify Wrapped has found your music soulmate",
-      "url": "https://edition.cnn.com/2026/12/02/entertainment/video/spotify-wrapped-music-audio-twin-digvid-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Spotify Wrapped has found your music soulmate",
-        "sourceUrl": "https://edition.cnn.com/2026/12/02/entertainment/video/spotify-wrapped-music-audio-twin-digvid-vrtc",
-        "zh": "Spotify 年度回顧已找到你的音樂靈魂伴侶",
-        "accepted": [
-          [
-            "Spotify",
-            "Wrapped",
-            "has",
-            "found",
-            "your",
-            "music",
-            "soulmate"
-          ]
-        ],
-        "distractors": [
-          "have",
-          "finds",
-          "the",
-          "an",
-          "is"
-        ],
-        "notes": [
-          {
-            "word": "has",
-            "text": "第三人稱單數現在完成式助動詞。",
-            "category": "時態"
-          },
-          {
-            "word": "found",
-            "text": "動詞 find 的過去分詞，與 has 構成現在完成式。",
-            "category": "時態"
-          },
-          {
-            "word": "your",
-            "text": "所有格代名詞，修飾 music soulmate。",
-            "category": "其他"
-          },
-          {
-            "word": "soulmate",
-            "text": "單數名詞，意指「靈魂伴侶」。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Russia strikes a third mall in Kyiv Thursday Telegram Kievskyi Dvizh",
-      "url": "https://edition.cnn.com/2026/12/03/europe/russia-kyiv-opera-center-nato-intl-hnk",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Russia strikes a third mall in Kyiv Thursday Telegram Kievskyi Dvizh",
-        "sourceUrl": "https://edition.cnn.com/2026/12/03/europe/russia-kyiv-opera-center-nato-intl-hnk",
-        "zh": "俄羅斯星期四轟炸基輔第三個購物中心 Telegram基輔斯基·德維日",
-        "accepted": [
-          [
-            "Russia",
-            "strikes",
+            "Iranian",
+            "school",
+            "turned",
+            "into",
             "a",
-            "third",
-            "mall",
-            "in",
-            "Kyiv",
-            "Thursday",
-            "Telegram",
-            "Kievskyi",
-            "Dvizh"
+            "memorial",
+            "after",
+            "deadly",
+            "missile",
+            "strike"
           ]
         ],
         "distractors": [
-          "strike",
-          "the",
-          "on",
-          "was",
-          "an"
+          "turning",
+          "in",
+          "an",
+          "strikes",
+          "memorials"
         ],
         "notes": [
           {
-            "word": "strikes",
-            "text": "第三人稱單數現在式動詞，新聞標題常用以表達過去發生的突發事件。",
-            "category": "時態"
-          },
-          {
-            "word": "third",
-            "text": "序數詞，表示「第三個」。",
+            "word": "turned",
+            "text": "過去分詞片語 turned into 用來修飾前面的 school，意指「被變成……的」。",
             "category": "其他"
           },
           {
-            "word": "in",
-            "text": "介係詞，用於城市名稱 Kyiv 前。",
+            "word": "into",
+            "text": "turn into 為固定片語，表示轉變成另一種狀態。",
             "category": "介係詞"
           },
           {
-            "word": "Thursday",
-            "text": "專有名詞，表示星期四。",
+            "word": "deadly",
+            "text": "雖然字尾為 ly，但在此處作為形容詞修飾 missile strike。",
             "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Five killed in incident at secretive Russian nuclear research facility, authorities say",
+      "url": "https://edition.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Five killed in incident at secretive Russian nuclear research facility, authorities say",
+        "sourceUrl": "https://edition.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl",
+        "zh": "俄羅斯祕密核研究設施發生事故，五人死亡，當局表示",
+        "accepted": [
+          [
+            "Five",
+            "killed",
+            "in",
+            "incident",
+            "at",
+            "secretive",
+            "Russian",
+            "nuclear",
+            "research",
+            "facility",
+            ",",
+            "authorities",
+            "say"
+          ]
+        ],
+        "distractors": [
+          "kill",
+          "an",
+          "on",
+          "saying",
+          "facilitys"
+        ],
+        "notes": [
+          {
+            "word": "killed",
+            "text": "此處為被動語態的簡化形式（[There were] five [people] killed）。",
+            "category": "時態"
+          },
+          {
+            "word": "at",
+            "text": "用來指特定地點（研究設施）的介係詞。",
+            "category": "介係詞"
+          },
+          {
+            "word": "authorities",
+            "text": "複數名詞，通常指官方或當局。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "ICE officer shoots man at San Antonio shopping center, police say",
+      "url": "https://edition.cnn.com/2026/12/04/us/ice-san-antonio-shooting-texas",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "ICE officer shoots man at San Antonio shopping center, police say",
+        "sourceUrl": "https://edition.cnn.com/2026/12/04/us/ice-san-antonio-shooting-texas",
+        "zh": "移民及海關執法局官員在聖安東尼奧購物中心槍擊男子，警方表示",
+        "accepted": [
+          [
+            "ICE",
+            "officer",
+            "shoots",
+            "man",
+            "at",
+            "San",
+            "Antonio",
+            "shopping",
+            "center",
+            ",",
+            "police",
+            "say"
+          ]
+        ],
+        "distractors": [
+          "shoot",
+          "a",
+          "in",
+          "saying",
+          "officers"
+        ],
+        "notes": [
+          {
+            "word": "shoots",
+            "text": "單數主詞 officer 搭配現在式動詞 shoots。",
+            "category": "時態"
+          },
+          {
+            "word": "at",
+            "text": "指在特定地點（購物中心）時使用的介係詞。",
+            "category": "介係詞"
+          },
+          {
+            "word": "police",
+            "text": "集合名詞，雖然形態為單數，但視為複數概念或作特定群體看待。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Did Jay-Z invent billionaire business casual?",
+      "url": "https://edition.cnn.com/2026/12/04/style/jay-z-style-evolution",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Did Jay-Z invent billionaire business casual?",
+        "sourceUrl": "https://edition.cnn.com/2026/12/04/style/jay-z-style-evolution",
+        "zh": "傑斯發明了億萬富翁商務休閒風嗎？",
+        "accepted": [
+          [
+            "Did",
+            "Jay",
+            "-",
+            "Z",
+            "invent",
+            "billionaire",
+            "business",
+            "casual",
+            "?"
+          ]
+        ],
+        "distractors": [
+          "Does",
+          "invented",
+          "billionaires",
+          "a",
+          "in"
+        ],
+        "notes": [
+          {
+            "word": "Did",
+            "text": "過去式的助動詞，用於主詞下方構成疑問句。",
+            "category": "時態"
+          },
+          {
+            "word": "invent",
+            "text": "助動詞 Did 後方需接原形動詞。",
+            "category": "時態"
+          },
+          {
+            "word": "billionaire",
+            "text": "在此處作為形容詞或名詞修飾語，用來形容 business casual 的風格。",
+            "category": "單複數"
           }
         ]
       }
